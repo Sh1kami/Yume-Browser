@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "upstreamCommit": "240969af5975604545e2a230c17bcb3868808f45",
+  "upstreamTree": "3dbfa9cc645e6f7b76c5c32677b0ea838a96f5c0",
+  "upstreamVersion": "162.0.2",
+  "purpose": "Windows x64 source-development only; no release, native run or installer approval",
+  "patches": [
+    {
+      "patch": "native/patches/0001-yume-native-chrome-palette.patch",
+      "manifest": "native/patch-manifest.json",
+      "patchSha256": "9515a4e0fba56c8e463f969ec4cf561aff49d2fb66dd3f50ead44ab53c4fe755",
+      "manifestSha256": "6faca38502b4350c832f4b2106a64a2f97717b64b72dc9e3b6aac92387d6c2be"
+    },
+    {
+      "patch": "native/patches/0002-yume-source-dev-identity.patch",
+      "manifest": "native/dev-identity-patch-manifest.json",
+      "patchSha256": "61e75f141510a1d0914aeb9906f24c7f59014889526ebe6f0094eb3b3bea1bf0",
+      "manifestSha256": "bc5a642cd586712827c449aef2b235e6b183502eec787667606d51e56c5de08a"
+    }
+  ],
+  "mozconfig": "native/config/dev-win64.mozconfig",
+  "mozconfigSha256": "d30fd3cfee70bae76f9a8da9060921c5ced510635652f83e82787612e747fb80"
+}

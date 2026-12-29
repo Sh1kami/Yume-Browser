@@ -7,3 +7,7 @@
 - Нет full upstream checkout; не выполнены Gecko/Windows compile, native screenshot, installer, real extensions test, browser process-memory benchmark, live decoder, native tab discard, signing/updates, реальная проверка профилей или Windows accessibility. Не подтверждено ни одного потребительского утверждения о производительности. Никакой установки или модификации компьютера пользователя. `benchmark-template.csv` — пустая схема измерений без выдуманных чисел.
 
 Перед первым настоящим релизом нужны все native gates из BUILD-WINDOWS и ARCHITECTURE, актуальные security patches и отдельная независимая проверка безопасности и лицензий. Preview не публиковалось, сайт не развёртывался.
+
+## Stage 2 addition
+
+12/12 Python source/config synthetic tests PASS. Stage2 patch SHA-256 `61e75f141510a1d0914aeb9906f24c7f59014889526ebe6f0094eb3b3bea1bf0`, exact four source blobs and upstream Git modes inspected. Both patches verified together using a tiny independent Git fixture assembled from seven exact upstream blobs, not the full source tree; eight output hashes and index paths PASS. The production CLI refuses synthetic tree; no fake upstream verification. Configure AST syntax only, no real mach configure/build/runtime. See `stage2-fragment-qa.json` and `STAGE2-IDENTITY.md`. Stage1 static preview unchanged, 6/6 Node retest PASS. Native updater release path deliberately absent; no release/user-machine changes.

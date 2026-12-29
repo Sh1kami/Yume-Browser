@@ -3,15 +3,15 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 219,
-      "sha256": "e48e9ec625626e0684cbd03a89834dc8399514496c4b74d46fc9b552a5ac3221",
-      "gitBlobSha1": "26bb256ed260ceeda789c92f3a74d4fbc09ce4aa"
+      "bytes": 328,
+      "sha256": "3de345c5dcb42e8a401baf0f857e3441cc08c2345ce9f238ea0fc75aed9887f6",
+      "gitBlobSha1": "ba18a4d4867d9588b87c4551d24936bdcc06868f"
     },
     {
       "path": "ASSETS.md",
-      "bytes": 2607,
-      "sha256": "350007cea306600d635efe693959ee17c956626d09d590b5ace36aec5d97807e",
-      "gitBlobSha1": "651e563b45954f4150464593c95eb35957e5d926"
+      "bytes": 3071,
+      "sha256": "76255cbf1b8ebe08c9270ca78857b66eb2896f008505b50678ffd511c090544e",
+      "gitBlobSha1": "5892e83d557e7f047f12160caf565930acea4173"
     },
     {
       "path": "LICENSE",
@@ -21,9 +21,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 3951,
-      "sha256": "344aff1c581a22ae1fbaf7fa514737e24f3c7742298d8471b1e299eab4bdc9c4",
-      "gitBlobSha1": "dbd5f07b748b26aca356dac9e8aadbaffc56f7d8"
+      "bytes": 6036,
+      "sha256": "3ade0a7296ae86f6bdcc42acbb8e82e7730768519cc111778797bfac64c4721a",
+      "gitBlobSha1": "e00617ca4a1ecc8267d9b637a3ec4f94a993da62"
     },
     {
       "path": "core/lifecycle.mjs",
@@ -51,15 +51,21 @@
     },
     {
       "path": "docs/BUILD-WINDOWS.md",
-      "bytes": 6501,
-      "sha256": "2a4608561f99ecf133149c6ff5a9a0ea15b8e81671c6784f02b818a7496c707b",
-      "gitBlobSha1": "4d278cf2bf73eb86a7138cb2300d915b1ba3b908"
+      "bytes": 10090,
+      "sha256": "2ba29aa15d383bbee9bc0785fd963a0a23f8cc456c302c0c00a15b0f82cd5a4e",
+      "gitBlobSha1": "23806b65cacd03c10d953604f8b69c44a960ec4f"
     },
     {
       "path": "docs/QA.md",
-      "bytes": 2404,
-      "sha256": "709e1d7aa816e28d297ea9f64c735d512223c44e17a98954caae9eb641a6f692",
-      "gitBlobSha1": "d392e7830b03838adae9cc381beffa38c64a8733"
+      "bytes": 3133,
+      "sha256": "314d264685de91acc0145dd27e2dfbd45e84729398985c73c6b604690ec123f0",
+      "gitBlobSha1": "e0fb7a5c2f7538f9dc4326c56ace58c6f36932ff"
+    },
+    {
+      "path": "docs/STAGE2-IDENTITY.md",
+      "bytes": 6612,
+      "sha256": "5ca1684685229fdfef312bb25708d4812931f7cc62b7a90153a17c45ec2656ec",
+      "gitBlobSha1": "27b8c7bf2a5493df5a7f45f746c5e2528562ae9a"
     },
     {
       "path": "docs/benchmark-template.csv",
@@ -74,6 +80,30 @@
       "gitBlobSha1": "e40d80a2c9faf8785b9aa0cb9998192cfaa99dbb"
     },
     {
+      "path": "docs/stage2-fragment-qa.json",
+      "bytes": 436,
+      "sha256": "e60e533cb669a253b8363525ae94c4a510d8843f693c18af10af042a72a0abf1",
+      "gitBlobSha1": "7d2aa72c04fbba618592cdc4cc176b6aad1e2179"
+    },
+    {
+      "path": "native/config/dev-win64.mozconfig",
+      "bytes": 802,
+      "sha256": "d30fd3cfee70bae76f9a8da9060921c5ced510635652f83e82787612e747fb80",
+      "gitBlobSha1": "f6e04d60f221f6e63aa60cc599afaa141db1a745"
+    },
+    {
+      "path": "native/dev-identity-patch-manifest.json",
+      "bytes": 1597,
+      "sha256": "bc5a642cd586712827c449aef2b235e6b183502eec787667606d51e56c5de08a",
+      "gitBlobSha1": "a92894d2ca9ffa045e7be3be5845bb258b0c7dda"
+    },
+    {
+      "path": "native/overlay-plan.json",
+      "bytes": 1069,
+      "sha256": "46657de2cc2c68f86e4b06b718644b7ba7f5dc0f320637830d4d700a5c365480",
+      "gitBlobSha1": "546ca775120f16990dcfa8cc5cb89f338a1097ca"
+    },
+    {
       "path": "native/patch-manifest.json",
       "bytes": 1514,
       "sha256": "6faca38502b4350c832f4b2106a64a2f97717b64b72dc9e3b6aac92387d6c2be",
@@ -84,6 +114,12 @@
       "bytes": 3747,
       "sha256": "9515a4e0fba56c8e463f969ec4cf561aff49d2fb66dd3f50ead44ab53c4fe755",
       "gitBlobSha1": "27590ba496c819d96571f5127fe788db1649f3a8"
+    },
+    {
+      "path": "native/patches/0002-yume-source-dev-identity.patch",
+      "bytes": 5570,
+      "sha256": "61e75f141510a1d0914aeb9906f24c7f59014889526ebe6f0094eb3b3bea1bf0",
+      "gitBlobSha1": "8d114921dc5516664607b452cb6bd5387598fc5b"
     },
     {
       "path": "preview/index.html",
@@ -120,6 +156,18 @@
       "bytes": 5682,
       "sha256": "05c6d738ce61dd35d44fec87c44a921db61c566f56f3338551b324a98296132a",
       "gitBlobSha1": "e4570f461a2a12838e7ff0e6f0f1544e1f85e6ca"
+    },
+    {
+      "path": "tests/test_prepare_overlay.py",
+      "bytes": 10936,
+      "sha256": "eacd68bb3a1f82532667cb3a5a19e7482ca73fc36eedeaf284b0954cc98ea4a1",
+      "gitBlobSha1": "6ed470f8f9c770937f133d49b57b3cbd6e07894e"
+    },
+    {
+      "path": "tools/prepare_overlay.py",
+      "bytes": 17781,
+      "sha256": "c1b7301cb239f24a2bac8f4f8ae15932673fb9b60956f461f315a8d9112bcfe9",
+      "gitBlobSha1": "470bc5e6ee196f0bc5277d76afa3c3d4b77da186"
     },
     {
       "path": "upstream-lock.json",

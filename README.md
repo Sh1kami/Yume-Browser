@@ -30,3 +30,16 @@ python -m http.server 8765 --bind 127.0.0.1
 Никакая экономия памяти, FPS, поддержка конкретных расширений, собственный профиль/установщик или готовность к повседневному использованию пока не подтверждены.
 
 [Архитектура](docs/ARCHITECTURE.md) · [Windows build](docs/BUILD-WINDOWS.md) · [QA](docs/QA.md) · [Ресурсы и лицензии](ASSETS.md)
+
+## Stage 2 · изолированный source-dev overlay
+
+Второй нативный патч вводит экспериментальные отдельные имена, профиль и идентичность разработки Yume. Сборка отказывается от официального branding/канала и общих Mozilla updater/helpers; для изолированной лаборатории updater не компилируется. Поэтому этот вариант **только для разработки в одноразовой VM**, не установка, релиз или повседневный браузер. Sandbox, подписи расширений и проверка MAR остаются обязательными, telemetry-предпочтения не изменены.
+
+`tools/prepare_overlay.py` проверяет offline exact upstream HEAD/tree/version, чистый самостоятельный checkout, Git blobs, хеши, восемь допустимых путей, отсутствие скрывающих изменения index flags, затем по явной команде применяет оба патча и проверяет все выходные хеши. Полный Gecko по-прежнему не скачан.
+
+```sh
+python -m unittest discover -s tests -p 'test_*.py'
+node --test tests/core.test.mjs
+```
+
+12/12 синтетических Python и 6/6 Node тестов проходят. Оба патча совместно проверены на семи точных upstream файлах (маленький синтетический Git checkout, восемь итоговых файлов); production CLI отвергает этот синтетический tree. Ни configure через mach, ни native EXE, ни extension/runtime/производительность не проверены. [Точная инструкция Windows и ограничения](docs/BUILD-WINDOWS.md) · [Stage 2: identity и release gates](docs/STAGE2-IDENTITY.md).

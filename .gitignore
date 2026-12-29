@@ -14,3 +14,7 @@
 .env.*
 *.pem
 *.key
+# Source-dev config reports may contain local machine paths/env.
+__pycache__/
+*.pyc
+private-yume-config.json

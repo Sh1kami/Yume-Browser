@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "synthetic Git tree from seven independently verified official base blobs; version marker; no full upstream checkout",
+  "baseFiles": 7,
+  "newFiles": 1,
+  "patches": 2,
+  "sourceCheck": "preflight-ok",
+  "stagedApply": "applied-and-verified",
+  "allPatchedHashesVerified": true,
+  "productionCLIRejectsSyntheticTree": true,
+  "nativeBuild": false,
+  "nativeRuntime": false,
+  "releaseReady": false
+}

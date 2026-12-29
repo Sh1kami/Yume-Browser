@@ -1,0 +1,36 @@
+{
+  "upstreamCommit": "240969af5975604545e2a230c17bcb3868808f45",
+  "upstreamTree": "3dbfa9cc645e6f7b76c5c32677b0ea838a96f5c0",
+  "patchSha256": "61e75f141510a1d0914aeb9906f24c7f59014889526ebe6f0094eb3b3bea1bf0",
+  "files": [
+    {
+      "path": "browser/moz.configure",
+      "baseBlobSha1": "8979a2e4e8d92e9aa4478c397cf4891211608f24",
+      "patchedBlobSha1": "600f5f48453ec2ec58305a904ee3ae8166a69501",
+      "patchedSha256": "a5b7d815c3f3474485269078f588d3a3b5a8649a19c4a078d003aae462033a02"
+    },
+    {
+      "path": "browser/branding/unofficial/configure.sh",
+      "baseBlobSha1": "f42e11ddad27285de8c58e4e48fa979119c37a72",
+      "patchedBlobSha1": "cc18f3fe077636e6f403ff430ccaf70f150db383",
+      "patchedSha256": "f024c78a0640446e855ff7fbcdf1ea0eeacf72bc6dda815984c544be4b8b3401"
+    },
+    {
+      "path": "browser/branding/unofficial/locales/en-US/brand.ftl",
+      "baseBlobSha1": "5eaea9a7c4e874640464aff1c123ae3058d98302",
+      "patchedBlobSha1": "8e2d504c99233d63ea04b040324957e24aab09be",
+      "patchedSha256": "6cfc502291f5bc44027fc39a4f3b8e3aaf02d2491ae724fa62c0eaf9b36b6d84"
+    },
+    {
+      "path": "browser/branding/unofficial/locales/en-US/brand.properties",
+      "baseBlobSha1": "346c3bdb509bf70237d4a1a4a6cd613f33fbf830",
+      "patchedBlobSha1": "03eee182a5b477559f6703b1230947a54ba7cabb",
+      "patchedSha256": "95075a5528de86fbebd448855b8eeb16496e07f84031193d41c1d641b3a2efdc"
+    }
+  ],
+  "verified": [
+    "official exact Git blobs (4 files)",
+    "source apply and reverse check",
+    "configure syntax source only; no mach/native build/runtime claim"
+  ]
+}
