@@ -1,0 +1,75 @@
+diff --git a/browser/app/profile/firefox.js b/browser/app/profile/firefox.js
+index cf1a2392c553c747f75a01560f615b240a572831..92e3f7ea335817680c0827cf0ff23c7506a71210 100644
+--- a/browser/app/profile/firefox.js
++++ b/browser/app/profile/firefox.js
+@@ -8,6 +8,9 @@
+ // (unless there is a compelling and documented reason for them to belong in
+ // another file).
+ //
++// Yume source-only appearance experiment. Off until native QA completes.
++pref("browser.yume.appearance.enabled", false);
++
+ // Please indent all prefs defined within #ifdef/#ifndef conditions. This
+ // improves readability, particular for conditional blocks that exceed a single
+ // screen.
+diff --git a/browser/themes/windows/browser.css b/browser/themes/windows/browser.css
+index 7a7024090ae24be5a32ce42f38c6256cb7d1d3c2..da2ecc35715d52c1441ad86690d2e990972ce329 100644
+--- a/browser/themes/windows/browser.css
++++ b/browser/themes/windows/browser.css
+@@ -4,6 +4,7 @@
+ 
+ @import url("chrome://browser/skin/browser-shared.css");
+ @import url("chrome://browser/skin/contextmenu.css");
++@import url("chrome://browser/skin/yume-chrome.css");
+ 
+ #menubar-items {
+   flex-direction: column; /* for flex hack */
+diff --git a/browser/themes/windows/jar.mn b/browser/themes/windows/jar.mn
+index 7d44c52adf89a1a91e3a351d02f117f6d2dd24eb..a1b657609bc21220af0c3d13b69652c98d787961 100644
+--- a/browser/themes/windows/jar.mn
++++ b/browser/themes/windows/jar.mn
+@@ -6,6 +6,7 @@
+ % skin browser classic/1.0 %skin/classic/browser/
+ #include ../shared/jar.inc.mn
+   skin/classic/browser/browser.css
++  skin/classic/browser/yume-chrome.css
+   skin/classic/browser/contextmenu.css            (../shared/contextmenu.css)
+   skin/classic/browser/monitor-base.png
+   skin/classic/browser/monitor-border.png
+diff --git a/browser/themes/windows/yume-chrome.css b/browser/themes/windows/yume-chrome.css
+new file mode 100644
+index 0000000000000000000000000000000000000000..3b9908bf19f1ee541d002750261156f1ebed6a13
+--- /dev/null
++++ b/browser/themes/windows/yume-chrome.css
+@@ -0,0 +1,31 @@
++/* This Source Code Form is subject to the terms of the Mozilla Public
++ * License, v. 2.0. If a copy of the MPL was not distributed with this
++ * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
++
++/* First Yume native Windows chrome experiment: a static palette only.
++ * Keep Gecko's toolbar, labels, origin, focus, permissions, hit targets,
++ * container indicators and tab handling. Respect themes, private windows,
++ * accessibility preferences, native surfaces and special window modes.
++ * Off by default pending a real Windows build and visual/accessibility QA. */
++@media -moz-pref("browser.yume.appearance.enabled") and (prefers-color-scheme: dark) and (not ((forced-colors) or (prefers-contrast) or (-moz-native-theme) or (-moz-windows-mica) or (-moz-windows-accent-color-in-titlebar))) {
++  :root:not([lwtheme], [builtintheme], [privatebrowsingmode], [contentanalysisactive], [popup-window], [mini-window], [taskbartab], [customizing], [inFullscreen], [ai-window])
++  #navigator-toolbox:not(.fullscreen-floating-toolbox) {
++    --yume-chrome-surface: #201a33;
++    --yume-chrome-inactive: #191628;
++    --yume-toolbar-surface: #2a2140;
++    --yume-tab-surface: #4a345f;
++    --yume-tab-line: #b583be;
++
++    --toolbox-background-color: var(--yume-chrome-surface);
++    --toolbox-background-color-inactive: var(--yume-chrome-inactive);
++    --toolbar-background-color: var(--yume-toolbar-surface);
++    --tab-background-color-selected: var(--yume-tab-surface);
++    --tab-border-color-selected: var(--yume-tab-line);
++
++    background-color: var(--toolbox-background-color);
++
++    &:-moz-window-inactive {
++      background-color: var(--toolbox-background-color-inactive);
++    }
++  }
++}

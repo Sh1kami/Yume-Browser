@@ -1,0 +1,36 @@
+{
+  "upstreamCommit": "240969af5975604545e2a230c17bcb3868808f45",
+  "upstreamTree": "3dbfa9cc645e6f7b76c5c32677b0ea838a96f5c0",
+  "patchSha256": "9515a4e0fba56c8e463f969ec4cf561aff49d2fb66dd3f50ead44ab53c4fe755",
+  "files": [
+    {
+      "path": "browser/app/profile/firefox.js",
+      "baseBlobSha1": "cf1a2392c553c747f75a01560f615b240a572831",
+      "patchedBlobSha1": "92e3f7ea335817680c0827cf0ff23c7506a71210",
+      "patchedSha256": "6fb65fad417f5586a379c335ac88e558417e957ecf6438874bc10e5dabaf6d15"
+    },
+    {
+      "path": "browser/themes/windows/browser.css",
+      "baseBlobSha1": "7a7024090ae24be5a32ce42f38c6256cb7d1d3c2",
+      "patchedBlobSha1": "da2ecc35715d52c1441ad86690d2e990972ce329",
+      "patchedSha256": "0d075a61efe99d132af9bc40c67e8636bc43f8380c1e0f0bd4c22a37c24b62d5"
+    },
+    {
+      "path": "browser/themes/windows/jar.mn",
+      "baseBlobSha1": "7d44c52adf89a1a91e3a351d02f117f6d2dd24eb",
+      "patchedBlobSha1": "a1b657609bc21220af0c3d13b69652c98d787961",
+      "patchedSha256": "1f338c8efc09369a5c960f268c9eba159e763c39849afb63e9dc898427fd8906"
+    },
+    {
+      "path": "browser/themes/windows/yume-chrome.css",
+      "baseBlobSha1": null,
+      "patchedBlobSha1": "3b9908bf19f1ee541d002750261156f1ebed6a13",
+      "patchedSha256": "74fb1c56968e697a7fd02d330db633ab627db1dddef09734cb1cde1117d3ecec"
+    }
+  ],
+  "verified": [
+    "official exact Git blobs (3 files)",
+    "git apply --check, apply, reverse --check",
+    "new CSS narrow scope; no compile/runtime claims"
+  ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru" data-theme="sakura" data-motion="soft">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="Yume — разработка браузера на базе Gecko. Интерактивный дизайн-превью, не установочная сборка.">
+<meta property="og:title" content="Yume — браузер в твоём стиле">
+<meta property="og:description" content="Приватный дизайн-превью. Реальный браузер находится в разработке.">
+<title>Yume · дизайн-превью</title>
+<link rel="icon" href="star.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="preview.mjs"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#top"><img src="star.svg" alt="" width="25" height="25">Yume</a><span class="state">SOURCE PREVIEW · 162.0.2</span><nav aria-label="Навигация сайта"><a href="#lab">Оформление</a><a href="#faq">Вопросы</a></nav></header>
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+ <div class="hero-art" aria-hidden="true"></div>
+ <div class="hero-copy"><span class="eyebrow"><span></span> ДИЗАЙН-ЛАБОРАТОРИЯ</span><h1 id="hero-title">Браузер<br>в твоём <em>стиле.</em></h1><p>Тихая красота, отзывчивый интерфейс и настоящий Gecko — направление разработки Yume.</p><a class="primary" href="#lab">Посмотреть интерфейс <span aria-hidden="true">↗</span></a><small>Установочная сборка ещё не готова. Ни одного обещания о памяти без измерений.</small></div>
+ <div class="demo-window" aria-label="Визуальная схема интерфейса, не работающий браузер">
+   <div class="tab-row" aria-hidden="true"><span class="window-brand"><img src="star.svg" alt="" width="18" height="18">Yume</span><span class="tab active">Новая вкладка <b>×</b></span><span class="tab quiet">Проект <b>×</b></span><span class="tab quiet">Заметки <b>×</b></span><span class="tab-plus">+</span><span class="window-buttons">− □ ×</span></div>
+   <div class="address-row" aria-hidden="true"><span>‹</span><span>›</span><span>↻</span><div class="address-box">⌕ &nbsp; Поиск или адрес сайта</div><span>☆</span><span>⋯</span></div>
+   <div class="newtab"><div class="art-layer" aria-hidden="true"></div><div class="new-content"><div class="signature" id="motion-target"><img src="star.svg" alt="" width="64" height="64"><strong>Yume</strong></div><div class="search-mock" aria-hidden="true">⌕ &nbsp; Найти в интернете</div><div class="shortcuts" aria-hidden="true"><i>✦<small>Избранное</small></i><i>◇<small>Проекты</small></i><i>✉<small>Почта</small></i><i>＋<small>Добавить</small></i></div><span class="mock-note">Визуальная схема · не браузер</span></div><span class="scene-caption" id="theme-label">Сакура на закате</span></div>
+ </div>
+</section>
+<section id="lab" class="lab"><div class="section-head"><div><span class="eyebrow">01 / НАСТРОЕНИЕ</span><h2>Семь палитр. Один характер.</h2><p>Пока представлены цветовые эскизы и один оригинальный векторный пейзаж. Героини и видеосцены — этап производства.</p></div><div class="motion-controls" role="group" aria-label="Движение"><button type="button" data-motion="off" aria-pressed="false">Выкл</button><button type="button" data-motion="soft" aria-pressed="true">Мягкие</button><button type="button" data-motion="jelly" aria-pressed="false">Желейные</button></div></div><div id="theme-cards" class="theme-cards" role="group" aria-label="Выбор палитры"></div><p id="announcement" class="sr" role="status" aria-live="polite"></p></section>
+<section class="features" aria-label="Направления разработки"><article><span>01</span><h3>Живые обои</h3><p>Постер сразу. Декодер только для видимой новой вкладки; пока протестирована консервативная логика выбора.</p></article><article><span>02</span><h3>Спящие вкладки</h3><p>Опора на штатный TabUnloader. Любое неизвестное состояние означает пропуск. Реальное подключение впереди.</p></article><article><span>03</span><h3>WebExtensions</h3><p>Целевой стандарт Firefox. Проверки подписей и приватных разрешений остаются. Совместимость ещё не подтверждена.</p></article></section>
+<section id="faq" class="faq"><h2>Частые вопросы</h2><details><summary>Это уже браузер?</summary><p>Нет. Этот файл — самостоятельный дизайн-превью. Нативный патч Windows привязан к реальному исходнику Firefox 162.0.2, но пока не собран.</p></details><details><summary>Где скачать?</summary><p>Загрузки установщика нет до реальной сборки, подписи и проверок.</p></details><details><summary>Будут ли работать расширения?</summary><p>Цель — сохранить штатные WebExtensions и AMO. Проверки конкретных подписанных дополнений на Yume ещё не выполнены.</p></details></section>
+</main><footer><a class="brand" href="#top"><img src="star.svg" alt="" width="21" height="21">Yume</a><span>Приватный дизайн-превью · Без загрузок и аналитики</span></footer>
+</body></html>

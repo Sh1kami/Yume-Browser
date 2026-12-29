@@ -1,0 +1,16 @@
+# Full Gecko source, isolated build output and machine profiles must stay elsewhere.
+/upstream/
+/yume-upstream-*/
+/obj-*/
+/.mozilla/
+/profiles/
+/artifacts/
+/node_modules/
+*.mar
+*.exe
+*.msi
+*.dmp
+.env
+.env.*
+*.pem
+*.key

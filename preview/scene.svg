@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#16162f"/><stop offset=".5" stop-color="#534271"/><stop offset=".81" stop-color="#c879a3"/><stop offset="1" stop-color="#f6adac"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#95658a"/><stop offset="1" stop-color="#201a39"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#fff1cb"/><stop offset=".63" stop-color="#ffb1bd"/><stop offset="1" stop-color="#f6a5aa" stop-opacity="0"/></radialGradient>
+  <g id="flower"><g fill="#f1a5cb"><ellipse rx="4" ry="9" transform="rotate(0) translate(0 -7)"/><ellipse rx="4" ry="9" transform="rotate(72) translate(0 -7)"/><ellipse rx="4" ry="9" transform="rotate(144) translate(0 -7)"/><ellipse rx="4" ry="9" transform="rotate(216) translate(0 -7)"/><ellipse rx="4" ry="9" transform="rotate(288) translate(0 -7)"/></g><circle r="3.4" fill="#f9d6a6"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h1000v650H0z"/>
+ <circle cx="697" cy="343" r="115" fill="url(#sun)"/>
+ <circle cx="697" cy="343" r="46" fill="#ffe2bb" opacity=".85"/>
+ <path d="M0 376 101 325l79 26 78-68 122 87 90-31 100 41 96-49 100 14 88-73 146 86v65H0Z" fill="#333053" opacity=".8"/>
+ <path d="M0 410 133 355l92 20 126-30 76 40 112 22 136-34 117 23 105-86 103 31v109H0Z" fill="#25243e"/>
+ <path d="M0 413q250 10 492-10t508 8v239H0Z" fill="url(#water)"/>
+ <path d="M650 419h107l-63 7 103 8-190 6 155 8-119 11 176 13-225 12 110 7-45 19-43-21 39-9-87-11 93-7-152-14 124-7-69-13z" fill="#ffbeaf" opacity=".35"/>
+ <g stroke="#f8b9cb" opacity=".19" stroke-linecap="round"><path d="M84 463h130M281 518h155M756 533h97M515 577h103M89 589h167M806 609h98"/></g>
+ <path d="M1000 650H616l88-53 105-37 92-91 99-63z" fill="#1b182b"/>
+ <path d="M1000 628 744 563 692 572l308 78zM1000 575l-205-54-12 7 217 59z" fill="#664359"/>
+ <path d="M1000 0C906 28 869 52 807 113L729 194l21 5 86-77 74-24 90-51Z" fill="#24192e"/>
+ <path d="M0 0C71 49 104 87 191 123l93 25-6 13-110-21L0 52Z" fill="#21162b"/>
+ <g opacity=".92"><use href="#flower" transform="translate(36 37) scale(2.8)"/><use href="#flower" transform="translate(101 79) scale(2)"/><use href="#flower" transform="translate(154 91) scale(1.7)"/><use href="#flower" transform="translate(208 137) scale(1.5)"/><use href="#flower" transform="translate(258 137) scale(1.1)"/><use href="#flower" transform="translate(872 78) scale(2.6)"/><use href="#flower" transform="translate(944 42) scale(3)"/><use href="#flower" transform="translate(814 122) scale(1.7)"/><use href="#flower" transform="translate(765 173) scale(1.3)"/></g>
+ <g fill="#f7b3d6" opacity=".78"><ellipse cx="310" cy="98" rx="3" ry="7" transform="rotate(60 310 98)"/><ellipse cx="492" cy="199" rx="3" ry="6" transform="rotate(-38 492 199)"/><ellipse cx="639" cy="112" rx="4" ry="8" transform="rotate(24 639 112)"/><ellipse cx="925" cy="281" rx="3" ry="9" transform="rotate(58 925 281)"/><ellipse cx="115" cy="281" rx="4" ry="8" transform="rotate(30 115 281)"/></g>
+</svg>
