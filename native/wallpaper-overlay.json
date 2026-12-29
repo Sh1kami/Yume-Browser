@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "upstreamCommit": "240969af5975604545e2a230c17bcb3868808f45",
+  "upstreamTree": "3dbfa9cc645e6f7b76c5c32677b0ea838a96f5c0",
+  "stage2PlanSha256": "46657de2cc2c68f86e4b06b718644b7ba7f5dc0f320637830d4d700a5c365480",
+  "patch": "native/patches/0003-yume-local-wallpaper-resources.patch",
+  "patchSha256": "bd5ded5cda5de919469749f33ca194833f86bbc9de5eefa4b2ac1e4e11a779fd",
+  "catalog": "design/wallpapers/catalog.json",
+  "catalogSha256": "3e3823cf12c5e69de54c59275b277a3007a7353d75ca9cc7c09a6cb1b166b4c7",
+  "files": [
+    {
+      "path": "browser/app/moz.build",
+      "baseBlobSha1": "e0bcda1e3e374dd5861cdb7e2f4530b8b6f2858e",
+      "patchedBlobSha1": "afd361abf6e516b44f6b1405e6552eb122f805c2",
+      "patchedSha256": "45db124317d04dc728d975c96a595e2879261c8903a3490e5a00c6386351a886"
+    },
+    {
+      "path": "browser/app/yume-sunset.webp",
+      "baseBlobSha1": null,
+      "patchedBlobSha1": "276dd09ef13bdb090af2cecaec7fcccbe5d339f1",
+      "patchedSha256": "0b61feab6792274483d1cd7a8e94b1b6a0ca5b668308f96cc344292e3fb8ee65"
+    },
+    {
+      "path": "browser/app/yume-rain.webp",
+      "baseBlobSha1": null,
+      "patchedBlobSha1": "f6084b587ffd3fcc7675d0f792b031ea4e0f6e86",
+      "patchedSha256": "76b82ca2ccbb37ef135a8e5a39792ed13ed251a889bf42798ec0c0bd2ae5c117"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "synthetic independent Git tree of eight exact official source blobs plus version marker; no full upstream checkout",
+  "officialBaseFiles": 8,
+  "newFiles": 3,
+  "textPatches": 3,
+  "binaryAssets": 2,
+  "outputFiles": 11,
+  "stage2PlanUnchanged": true,
+  "preflight": "preflight-ok",
+  "apply": "applied-and-verified",
+  "allOutputHashesAndIndexPathsVerified": true,
+  "productionCLIRejectsSyntheticTree": true,
+  "nativeConfigure": false,
+  "nativeBuild": false,
+  "nativeRuntime": false,
+  "releaseReady": false,
+  "preview": "actual HTTP entrypoint and DOM doubles, not Chromium or Gecko visual rendering",
+  "unitTests": {
+    "python": 18,
+    "node": 10
+  }
+}

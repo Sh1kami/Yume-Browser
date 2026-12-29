@@ -11,3 +11,7 @@
 ## Stage 2 addition
 
 12/12 Python source/config synthetic tests PASS. Stage2 patch SHA-256 `61e75f141510a1d0914aeb9906f24c7f59014889526ebe6f0094eb3b3bea1bf0`, exact four source blobs and upstream Git modes inspected. Both patches verified together using a tiny independent Git fixture assembled from seven exact upstream blobs, not the full source tree; eight output hashes and index paths PASS. The production CLI refuses synthetic tree; no fake upstream verification. Configure AST syntax only, no real mach configure/build/runtime. See `stage2-fragment-qa.json` and `STAGE2-IDENTITY.md`. Stage1 static preview unchanged, 6/6 Node retest PASS. Native updater release path deliberately absent; no release/user-machine changes.
+
+## Stage 3 addition
+
+Two immutable local artwork files (same verified original Website WebPs) + dedicated finite local controls and guarded native resource packaging. Three source patches + 2 binary additions preflight/applied as one to eight exact official base source blobs in a small independent synthetic Git tree, 11 output blobs and SHA256/index paths PASS; full upstream remains absent and production CLI rejects the synthetic tree. 18 Python and 10 Node tests PASS; actual local HTTP preview entrypoint, CSP, both asset bytes/MIME and real controller exercised with DOM doubles, not a browser. No new Chromium render run due shared low-disk/QA priority. No source/native build/runtime/real picker or security/extension performance proof. [Stage 3](STAGE3-WALLPAPERS.md).

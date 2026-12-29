@@ -1,0 +1,26 @@
+diff --git a/browser/app/moz.build b/browser/app/moz.build
+index e0bcda1e3e374dd5861cdb7e2f4530b8b6f2858e..afd361abf6e516b44f6b1405e6552eb122f805c2 100644
+--- a/browser/app/moz.build
++++ b/browser/app/moz.build
+@@ -33,6 +33,21 @@
+ 
+ # Neither channel-prefs.js nor firefox.exe want to end up in dist/bin/browser.
+ DIST_SUBDIR = ""
++
++# Yume source-dev only: ship two static, local, user-selectable theme images.
++# Use the existing New Tab custom-wallpaper picker, not a new content
++# principal, automatic import, telemetry event, remote URL or decoder.
++if (
++    CONFIG["OS_ARCH"] == "WINNT"
++    and CONFIG["MOZ_APP_NAME"] == "yumedev"
++    and CONFIG["MOZ_APP_VENDOR"] == "Yume"
++    and CONFIG["MOZ_APP_PROFILE"] == "YumeBrowserDev"
++    and CONFIG["MOZ_UPDATE_CHANNEL"] == "yume-source-dev"
++):
++    FINAL_TARGET_FILES.yume.wallpapers += [
++        "yume-sunset.webp",
++        "yume-rain.webp",
++    ]
+ 
+ if CONFIG["MOZ_WIDGET_TOOLKIT"] != "cocoa":
+     GeneratedFile(

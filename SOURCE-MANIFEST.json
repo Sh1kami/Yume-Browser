@@ -9,9 +9,9 @@
     },
     {
       "path": "ASSETS.md",
-      "bytes": 3071,
-      "sha256": "76255cbf1b8ebe08c9270ca78857b66eb2896f008505b50678ffd511c090544e",
-      "gitBlobSha1": "5892e83d557e7f047f12160caf565930acea4173"
+      "bytes": 4478,
+      "sha256": "c020dc1249b6da5f0b042c83abe11d548f44911c9ae7aedce2d0cfd85e15dfab",
+      "gitBlobSha1": "53b9b98f7af482767ac5d0df08df9ec6d5cfa6f5"
     },
     {
       "path": "LICENSE",
@@ -21,15 +21,21 @@
     },
     {
       "path": "README.md",
-      "bytes": 6036,
-      "sha256": "3ade0a7296ae86f6bdcc42acbb8e82e7730768519cc111778797bfac64c4721a",
-      "gitBlobSha1": "e00617ca4a1ecc8267d9b637a3ec4f94a993da62"
+      "bytes": 9197,
+      "sha256": "5d336a1133f7d1b4cf2c38d13cf2a86100555c007e47f0d4ceb3f77e050a415e",
+      "gitBlobSha1": "4e836a31934c7b32fa8e6dc03b20f8b4d9c1e565"
     },
     {
       "path": "core/lifecycle.mjs",
       "bytes": 2500,
       "sha256": "f19eba03f3d3cd0aa2be8496b19326bb626cde650e328ccfda473a42636618df",
       "gitBlobSha1": "c7b957e770140704704cfd7bdbe02ab1a4028c76"
+    },
+    {
+      "path": "core/preview-preferences.mjs",
+      "bytes": 1788,
+      "sha256": "8af7034d427eafee10586af60e5ca7dea2940a43778acac25f0786bc8f498228",
+      "gitBlobSha1": "fe2df6027964c68e3d92614d5fc87a2d77423119"
     },
     {
       "path": "core/theme-manifest.mjs",
@@ -44,28 +50,52 @@
       "gitBlobSha1": "179de39036dacc97e0a4a7316551138e6b378899"
     },
     {
+      "path": "design/wallpapers/catalog.json",
+      "bytes": 1051,
+      "sha256": "3e3823cf12c5e69de54c59275b277a3007a7353d75ca9cc7c09a6cb1b166b4c7",
+      "gitBlobSha1": "ae5139ae407d8f162afe889796e0db09d0ba2b33"
+    },
+    {
+      "path": "design/wallpapers/rain.webp",
+      "bytes": 231666,
+      "sha256": "76b82ca2ccbb37ef135a8e5a39792ed13ed251a889bf42798ec0c0bd2ae5c117",
+      "gitBlobSha1": "f6084b587ffd3fcc7675d0f792b031ea4e0f6e86"
+    },
+    {
+      "path": "design/wallpapers/sunset.webp",
+      "bytes": 195032,
+      "sha256": "0b61feab6792274483d1cd7a8e94b1b6a0ca5b668308f96cc344292e3fb8ee65",
+      "gitBlobSha1": "276dd09ef13bdb090af2cecaec7fcccbe5d339f1"
+    },
+    {
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 10713,
-      "sha256": "9ecef2748b88694e665e1bfdfd93fdc7c74f6043d2de7e0005c155ac7e90ea42",
-      "gitBlobSha1": "be2ef8f61b3e1493a0bd3118e8207e19ce97fcb0"
+      "bytes": 12058,
+      "sha256": "fc39a7dde2b7ff310c34f804f478504e8c826593d6af767943db05a15b6b5560",
+      "gitBlobSha1": "2a2ff9fa62b113cacf642c147bd9c97e079cc5b7"
     },
     {
       "path": "docs/BUILD-WINDOWS.md",
-      "bytes": 10090,
-      "sha256": "2ba29aa15d383bbee9bc0785fd963a0a23f8cc456c302c0c00a15b0f82cd5a4e",
-      "gitBlobSha1": "23806b65cacd03c10d953604f8b69c44a960ec4f"
+      "bytes": 11659,
+      "sha256": "817c636e0cfe26df6e8d15195388ead261aac7de31db05b9fa3436111e8277a3",
+      "gitBlobSha1": "427ed3e24d20c7670f4b3039658a9958eecf81e9"
     },
     {
       "path": "docs/QA.md",
-      "bytes": 3133,
-      "sha256": "314d264685de91acc0145dd27e2dfbd45e84729398985c73c6b604690ec123f0",
-      "gitBlobSha1": "e0fb7a5c2f7538f9dc4326c56ace58c6f36932ff"
+      "bytes": 3913,
+      "sha256": "bb06e80b17b67555427a71a03f0c546488b072dd208e5c39de516ab9660a7463",
+      "gitBlobSha1": "92a1971ef5624c008b23ab31a54d2b54654e3317"
     },
     {
       "path": "docs/STAGE2-IDENTITY.md",
       "bytes": 6612,
       "sha256": "5ca1684685229fdfef312bb25708d4812931f7cc62b7a90153a17c45ec2656ec",
       "gitBlobSha1": "27b8c7bf2a5493df5a7f45f746c5e2528562ae9a"
+    },
+    {
+      "path": "docs/STAGE3-WALLPAPERS.md",
+      "bytes": 6407,
+      "sha256": "aa20eded7d00331bee496c8a2508430e66f4e78e1af444f7f410943b54177123",
+      "gitBlobSha1": "3d90e22ae8b71d2e8a9fb6ba2a09788768870c0b"
     },
     {
       "path": "docs/benchmark-template.csv",
@@ -84,6 +114,12 @@
       "bytes": 436,
       "sha256": "e60e533cb669a253b8363525ae94c4a510d8843f693c18af10af042a72a0abf1",
       "gitBlobSha1": "7d2aa72c04fbba618592cdc4cc176b6aad1e2179"
+    },
+    {
+      "path": "docs/stage3-fragment-qa.json",
+      "bytes": 702,
+      "sha256": "a86056bffda12576502d09fedd6c93566c8784d47e1addfb29e4ee2ef9ce93c2",
+      "gitBlobSha1": "fc050cebf2424dc3054e430c8452f687af710b04"
     },
     {
       "path": "native/config/dev-win64.mozconfig",
@@ -122,16 +158,28 @@
       "gitBlobSha1": "8d114921dc5516664607b452cb6bd5387598fc5b"
     },
     {
+      "path": "native/patches/0003-yume-local-wallpaper-resources.patch",
+      "bytes": 976,
+      "sha256": "bd5ded5cda5de919469749f33ca194833f86bbc9de5eefa4b2ac1e4e11a779fd",
+      "gitBlobSha1": "cec96ac4b13da2659c10705cb30bab9057261213"
+    },
+    {
+      "path": "native/wallpaper-overlay.json",
+      "bytes": 1308,
+      "sha256": "36e9b9646fbdc98f900b2e0e88b545c7c5e6313ad5972bb3713259dbb0bf30b5",
+      "gitBlobSha1": "ef74415093951d710c45efe67402bbe969bcb1a7"
+    },
+    {
       "path": "preview/index.html",
-      "bytes": 6391,
-      "sha256": "0f06babfbbbbb1987877c12a230ba0e7a32db21971cad38b3b2a1b867f36a1cf",
-      "gitBlobSha1": "da351a35afdf73ecb99a4b542c52d84296fa2823"
+      "bytes": 8116,
+      "sha256": "88027e5956d219b49c3368c8803f681debce842bc868f1ee388c38bfe7cbe859",
+      "gitBlobSha1": "4d7ce72e82b876d4e35f8f4efc162b6fc430afb9"
     },
     {
       "path": "preview/preview.mjs",
-      "bytes": 2739,
-      "sha256": "a45fac36d2bccd313c52f1f3b00ef0ca3dc399c125940268443e80817e9cdc16",
-      "gitBlobSha1": "8831299cd0ff8068419bef890500993e8c27dcea"
+      "bytes": 5199,
+      "sha256": "14754a6f6a43d581e28f92410b6910480eaf3a7dc9c9eb9ff12a1ac02baf5161",
+      "gitBlobSha1": "76840dab143f80e82c94cce17da33f803c154df6"
     },
     {
       "path": "preview/scene.svg",
@@ -147,9 +195,9 @@
     },
     {
       "path": "preview/style.css",
-      "bytes": 9523,
-      "sha256": "d9973eb6dd8022eab2b072ac8462eb2294e8bfa5accdc5b0c68911b1396b5ba7",
-      "gitBlobSha1": "6256e5fa9d0fe2af7312ff92856d30c6465fc269"
+      "bytes": 12027,
+      "sha256": "b7bf9a3d3ac915a446bdfcf3589a34460df4539422756e942394437ca85b9e40",
+      "gitBlobSha1": "8d0b0f6d6ee0e5144304830c900d561ba3ab2ae5"
     },
     {
       "path": "tests/core.test.mjs",
@@ -158,10 +206,34 @@
       "gitBlobSha1": "e4570f461a2a12838e7ff0e6f0f1544e1f85e6ca"
     },
     {
+      "path": "tests/preview-controller.test.mjs",
+      "bytes": 4998,
+      "sha256": "24304a71ab4f4e5813c47b0c45989f88667bbe38dd1485f76371de28abd5a30c",
+      "gitBlobSha1": "914d1ab175e302e56f74b524ca4572ac5f35fcc4"
+    },
+    {
+      "path": "tests/preview-preferences.test.mjs",
+      "bytes": 1866,
+      "sha256": "8adfef1604a0489efc5b148104f965065b72588d8a0f4b0cb586c4b800501866",
+      "gitBlobSha1": "873e29fe325d55ce20e885bf030ea14856167891"
+    },
+    {
       "path": "tests/test_prepare_overlay.py",
       "bytes": 10936,
       "sha256": "eacd68bb3a1f82532667cb3a5a19e7482ca73fc36eedeaf284b0954cc98ea4a1",
       "gitBlobSha1": "6ed470f8f9c770937f133d49b57b3cbd6e07894e"
+    },
+    {
+      "path": "tests/test_prepare_wallpapers.py",
+      "bytes": 5574,
+      "sha256": "4a1d94f32bc9d866919b3dbb03916e9ac43110b4a096140f8dc5bfaabc468576",
+      "gitBlobSha1": "f52d3aa53242824f71bad455195f3d9468334f82"
+    },
+    {
+      "path": "tests/test_preview_assets.py",
+      "bytes": 3217,
+      "sha256": "e69a0613aca67526e8467ca5f37f92aa4ffa9ae6478b2d5407ede6ae86cf163a",
+      "gitBlobSha1": "751d77820a9258956316e919050817073b38bb28"
     },
     {
       "path": "tools/prepare_overlay.py",
@@ -170,11 +242,17 @@
       "gitBlobSha1": "470bc5e6ee196f0bc5277d76afa3c3d4b77da186"
     },
     {
+      "path": "tools/prepare_wallpapers.py",
+      "bytes": 11737,
+      "sha256": "7b6680245f152146a520028b10f7b86d2c8d7c0dd7f54ec4194ec2b5c364372f",
+      "gitBlobSha1": "3fb01dd4dd9907c26485d3d3493ba8ca61ba7451"
+    },
+    {
       "path": "upstream-lock.json",
       "bytes": 1058,
       "sha256": "15d8e470833035be6aeee75959502321e0d6195ec63076b0d3696e877ca35eb7",
       "gitBlobSha1": "3f2c8d5a55138d496d24072921091bd95fb40f23"
     }
   ],
-  "note": "All tracked source payloads excluding this manifest itself. No private reference image, upstream checkout, installer, credentials or machine profile."
+  "note": "All tracked source payloads excluding this manifest itself. Only two previously approved original WebP local art assets; no user reference image, full upstream checkout, installer, credentials or machine profile."
 }

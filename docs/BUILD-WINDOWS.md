@@ -75,3 +75,20 @@ Native testing сначала отрезать внешний интернет �
 - Новые собственные brand resources/licensing: нынешний текстовый dev brand всё ещё использует upstream unofficial placeholder icons и Windows installer definitions. Не распространять их; собственная gallery/icons/installer и release service identity review обязательны. 
 - Завершить независимую product/update identity и подписанный собственный update channel, security patch policy, rollback test, extension/AMO compatibility и privacy review. Никаких отключений signature checking или sandbox; Fission/TLS/secure browsing остаются upstream. Вновь включить и проверить безопасный обновляемый release build до любой реальной установки. 
 - Работа через официальный [build guide](https://firefox-source-docs.mozilla.org/setup/configuring_build_options.html), [branding guide](https://firefox-source-docs.mozilla.org/browser/branding/docs/index.html), [update design principles](https://firefox-source-docs.mozilla.org/toolkit/mozapps/update/docs/DesignPrinciples.html). Частный ручной Windows QA, pinned toolchain, synthetic profile, hashes. Ни workflow, ни CI/deploy/release пока не создавались.
+
+## Optional Stage 3: include the two local Yume posters
+
+Do **not** layer on top of an already applied Stage 2 checkout. Use a new pristine exact pinned checkout (or retain Stage 2 as-is and do not proceed). Replace the two Stage 2 check/apply commands with:
+
+```sh
+python /absolute/path/to/Yume-Browser/tools/prepare_wallpapers.py check --checkout /absolute/path/to/yume-upstream-dev
+python /absolute/path/to/Yume-Browser/tools/prepare_wallpapers.py apply --checkout /absolute/path/to/yume-upstream-dev --confirm-source-dev-only
+```
+
+Everything else (exact Stage 2 mozconfig, configure/evidence verification, build-only-in-dedicated-VM) remains unchanged. Once actually built, verify the resulting resource files without running the browser:
+
+```sh
+python /absolute/path/to/Yume-Browser/tools/prepare_wallpapers.py verify-dist --dist-bin /absolute/path/to/yume-upstream-dev/obj-yume-source-dev/dist/bin
+```
+
+Expected local files under `dist/bin/yume/wallpapers/`: `yume-sunset.webp`, `yume-rain.webp`. This verifies bytes only, not an installer, actual display or Firefox runtime. Later, in the isolated **normal** throwaway profile, use the stock newtab customization "Wallpapers / Upload image" picker (if exposed) to choose one of those exact files. Nothing imports automatically. Native feature availability may depend on upstream state/configuration; if the picker is not present, stop for native review, do not force hidden flags, bypass permissions, adjust RemoteSettings or alter telemetry. This isolated experiment is not a usable or distributeable browser.

@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "scenes": [
+    {
+      "id": "sunset",
+      "label": "Сакура на закате",
+      "file": "sunset.webp",
+      "nativeFile": "yume-sunset.webp",
+      "mime": "image/webp",
+      "bytes": 195032,
+      "sha256": "0b61feab6792274483d1cd7a8e94b1b6a0ca5b668308f96cc344292e3fb8ee65",
+      "gitBlobSha1": "276dd09ef13bdb090af2cecaec7fcccbe5d339f1",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "sourcePngSha256": "4d4dc211824112ce8704cbe7bf2477deb76f62c57e485c6148fba3210da06ce8"
+    },
+    {
+      "id": "rain",
+      "label": "Дождливое окно",
+      "file": "rain.webp",
+      "nativeFile": "yume-rain.webp",
+      "mime": "image/webp",
+      "bytes": 231666,
+      "sha256": "76b82ca2ccbb37ef135a8e5a39792ed13ed251a889bf42798ec0c0bd2ae5c117",
+      "gitBlobSha1": "f6084b587ffd3fcc7675d0f792b031ea4e0f6e86",
+      "width": 1672,
+      "height": 941,
+      "animated": false,
+      "sourcePngSha256": "359098f93caa325162a7afd752425cf40654475067931e63528b6c30bd36ef24"
+    }
+  ]
+}

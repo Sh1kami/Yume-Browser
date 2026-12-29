@@ -48,3 +48,9 @@
 [Add-on signing](https://support.mozilla.org/en-US/kb/add-on-signing-in-firefox) ·
 [Extensions and private browsing](https://support.mozilla.org/en-US/kb/extensions-private-browsing) ·
 [Application Update](https://firefox-source-docs.mozilla.org/toolkit/mozapps/update/docs/Concepts.html).
+
+
+### Stage 3 · safe local assets
+
+Две оригинальные static WebP сцены теперь заменили векторный placeholder в **local preview**, не являются native Gecko wallpaper UI. Отдельные palette/scene/motion controls, no network, Off убирает src, system high contrast suppresses art, reduced motion disables star movement. 
+Нативная интеграция этой стадии ограничена точной упаковкой тех же двух local files через существующий `browser/app/moz.build` под исключительно dev identity. Изучены реальные `WallpaperCategories.jsx`, `WallpaperFeed.sys.mjs`, `Base.jsx` и их штатный upload flow: user file picker, MIME/limit checks, calculateTheme, Blob, profile file lock. Никаких новых privileged message routes, telemetry schema/prefs, about redirector, CSP or contentaccessible registrations не добавлено. Прямой автоматический newtab override потребовал бы доказанного per-window private state, existing wallpaper precedence, startup cache, CSP и built-in/XPI train-hop compatibility; до native QA это отложено. Stock newtab behavior/network remains upstream. См. STAGE3-WALLPAPERS.
