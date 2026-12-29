@@ -43,3 +43,9 @@ node --test tests/core.test.mjs
 ```
 
 12/12 синтетических Python и 6/6 Node тестов проходят. Оба патча совместно проверены на семи точных upstream файлах (маленький синтетический Git checkout, восемь итоговых файлов); production CLI отвергает этот синтетический tree. Ни configure через mach, ни native EXE, ни extension/runtime/производительность не проверены. [Точная инструкция Windows и ограничения](docs/BUILD-WINDOWS.md) · [Stage 2: identity и release gates](docs/STAGE2-IDENTITY.md).
+
+## Сайт проекта / Project site
+
+[Исходники отдельного лендинга в gh-pages](https://github.com/Sh1kami/Yume-Browser/tree/gh-pages). Статический сайт готов и проверен на пяти разрешениях. Публикация Pages в закрытом репозитории недоступна на текущем тарифе GitHub; код остаётся закрытым.
+
+[Приватный dev-preview v0.1.0-dev-preview.1](https://github.com/Sh1kami/Yume-Browser/releases/tag/v0.1.0-dev-preview.1).
