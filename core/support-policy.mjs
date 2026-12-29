@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MPL-2.0
-// Fixed navigation-only links for the owner's private Yume repository.
+// Fixed navigation-only links for the Yume repository.
 // No account data, API token, issue submission, star action, update endpoint,
 // download executable or signature trust is represented in this module.
 const REPO = "https://github.com/Sh1kami/Yume-Browser";

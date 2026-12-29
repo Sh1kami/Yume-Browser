@@ -11,7 +11,7 @@ import {
 const patch = await readFile(new URL("../native/patches/0004-yume-source-dev-about-support.patch", import.meta.url), "utf8");
 const preview = await readFile(new URL("../preview/index.html", import.meta.url), "utf8");
 
-test("fixed links open the private site's source, release list and explicit issue forms only", () => {
+test("fixed links open the project's site source, release list and explicit issue forms only", () => {
   assert.ok(Object.isFrozen(projectLinks));
   for (const [key,href] of Object.entries(projectLinks)) {
     const url=new URL(href);
@@ -35,6 +35,8 @@ test("fixed links open the private site's source, release list and explicit issu
     assert.equal(getProjectLink(invalid),null);
   }
   assert.match(preview,/target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"/);
+  assert.match(preview,/не связан с Mozilla и не одобрен ею/);
+  assert.match(patch,/not affiliated with or endorsed by Mozilla/);
   assert.ok(!patch.includes("aboutDialog-appUpdater.js b/") && !patch.includes("MOZ_VERIFY_MAR_SIGNATURE"));
 });
 

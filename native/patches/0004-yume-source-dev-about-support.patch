@@ -1,60 +1,11 @@
-diff --git a/browser/base/content/aboutDialog.xhtml b/browser/base/content/aboutDialog.xhtml
-index 6effd7760903c22d92248db48c02c843b2497b4f..a75be6977326fa5b830a623790dbf2d04bad33cb 100644
---- a/browser/base/content/aboutDialog.xhtml
-+++ b/browser/base/content/aboutDialog.xhtml
-@@ -117,6 +117,42 @@
-             <label id="currentChannel" data-l10n-name="current-channel"/>
-           </description>
- #endif
-+#ifndef MOZ_UPDATER
-+          <!-- Yume source-dev only; the identity guard in aboutDialog.js
-+               leaves this hidden in every other build. Native updater UI
-+               above and upstream license/credits below are unchanged. -->
-+          <vbox id="yume-dev-support" hidden="true">
-+            <description class="text-blurb" data-l10n-id="yume-dev-update-status"/>
-+            <description class="text-blurb" data-l10n-id="yume-dev-project-links"/>
-+            <description class="text-blurb">
-+              <label id="yume-dev-site-link" is="text-link"
-+                     href="https://github.com/Sh1kami/Yume-Browser/tree/gh-pages"
-+                     data-l10n-id="yume-dev-website-source"/>
-+              <label id="yume-dev-release-link" is="text-link"
-+                     href="https://github.com/Sh1kami/Yume-Browser/releases"
-+                     data-l10n-id="yume-dev-releases"/>
-+            </description>
-+            <description class="text-blurb" data-l10n-id="yume-dev-feedback-note"/>
-+            <description class="text-blurb">
-+              <label id="yume-dev-bug-link" is="text-link"
-+                     href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Bug%3A%20"
-+                     data-l10n-id="yume-dev-report-bug"/>
-+              <label id="yume-dev-idea-link" is="text-link"
-+                     href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Idea%3A%20"
-+                     data-l10n-id="yume-dev-suggest-idea"/>
-+            </description>
-+            <vbox id="yume-dev-star-reminder" hidden="true">
-+              <description class="text-blurb" data-l10n-id="yume-dev-star-note"/>
-+              <hbox align="center">
-+                <label id="yume-dev-star-link" is="text-link"
-+                       href="https://github.com/Sh1kami/Yume-Browser"
-+                       data-l10n-id="yume-dev-open-repository"/>
-+                <button id="yume-dev-star-dismiss"
-+                        data-l10n-id="yume-dev-star-dismiss"/>
-+              </hbox>
-+            </vbox>
-+          </vbox>
-+#endif
-           <vbox id="experimental" hidden="true">
-             <description class="text-blurb" id="warningDesc" data-l10n-id="warningDesc-version"></description>
-             <description class="text-blurb" id="communityExperimentalDesc" data-l10n-id="community-exp">
 diff --git a/browser/base/content/aboutDialog.js b/browser/base/content/aboutDialog.js
 index 9ce7aa058ce2156bcb213984416282da05d7e69b..6995954cfd0b8472732cdc6adb6d0cc763e9a154 100644
 --- a/browser/base/content/aboutDialog.js
 +++ b/browser/base/content/aboutDialog.js
-@@ -22,6 +22,55 @@
-     "chrome://browser/content/aboutDialog-appUpdater.js",
-     this
+@@ -24,6 +24,55 @@ if (AppConstants.MOZ_UPDATER) {
    );
-+}
-+
+ }
+ 
 +// Yume source-dev support panel: no network, update checking or issue
 +// creation. Links use the existing explicit text-link navigation.
 +function initYumeDevSupport() {
@@ -102,10 +53,12 @@ index 9ce7aa058ce2156bcb213984416282da05d7e69b..6995954cfd0b8472732cdc6adb6d0cc7
 +      // A locked/unavailable pref still allows session-only dismissal.
 +    }
 +  });
- }
- 
++}
++
  function init() {
-@@ -198,6 +247,8 @@
+   let defaults = Services.prefs.getDefaultBranch(null);
+   let distroId = defaults.getCharPref("distribution.id", "");
+@@ -198,6 +247,8 @@ function init() {
        onUnload(e);
      });
    }
@@ -114,25 +67,74 @@ index 9ce7aa058ce2156bcb213984416282da05d7e69b..6995954cfd0b8472732cdc6adb6d0cc7
  }
  
  init();
+diff --git a/browser/base/content/aboutDialog.xhtml b/browser/base/content/aboutDialog.xhtml
+index 6effd7760903c22d92248db48c02c843b2497b4f..a9c66e3bfc0d867d6e3e69524a2df019b0d29dbe 100644
+--- a/browser/base/content/aboutDialog.xhtml
++++ b/browser/base/content/aboutDialog.xhtml
+@@ -116,6 +116,43 @@
+                        data-l10n-attrs="{&quot;channel&quot;: &quot;&quot;}">
+             <label id="currentChannel" data-l10n-name="current-channel"/>
+           </description>
++#endif
++#ifndef MOZ_UPDATER
++          <!-- Yume source-dev only; the identity guard in aboutDialog.js
++               leaves this hidden in every other build. Native updater UI
++               above and upstream license/credits below are unchanged. -->
++          <vbox id="yume-dev-support" hidden="true">
++            <description class="text-blurb" data-l10n-id="yume-dev-independence"/>
++            <description class="text-blurb" data-l10n-id="yume-dev-update-status"/>
++            <description class="text-blurb" data-l10n-id="yume-dev-project-links"/>
++            <description class="text-blurb">
++              <label id="yume-dev-site-link" is="text-link"
++                     href="https://github.com/Sh1kami/Yume-Browser/tree/gh-pages"
++                     data-l10n-id="yume-dev-website-source"/>
++              <label id="yume-dev-release-link" is="text-link"
++                     href="https://github.com/Sh1kami/Yume-Browser/releases"
++                     data-l10n-id="yume-dev-releases"/>
++            </description>
++            <description class="text-blurb" data-l10n-id="yume-dev-feedback-note"/>
++            <description class="text-blurb">
++              <label id="yume-dev-bug-link" is="text-link"
++                     href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Bug%3A%20"
++                     data-l10n-id="yume-dev-report-bug"/>
++              <label id="yume-dev-idea-link" is="text-link"
++                     href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Idea%3A%20"
++                     data-l10n-id="yume-dev-suggest-idea"/>
++            </description>
++            <vbox id="yume-dev-star-reminder" hidden="true">
++              <description class="text-blurb" data-l10n-id="yume-dev-star-note"/>
++              <hbox align="center">
++                <label id="yume-dev-star-link" is="text-link"
++                       href="https://github.com/Sh1kami/Yume-Browser"
++                       data-l10n-id="yume-dev-open-repository"/>
++                <button id="yume-dev-star-dismiss"
++                        data-l10n-id="yume-dev-star-dismiss"/>
++              </hbox>
++            </vbox>
++          </vbox>
+ #endif
+           <vbox id="experimental" hidden="true">
+             <description class="text-blurb" id="warningDesc" data-l10n-id="warningDesc-version"></description>
 diff --git a/browser/locales/en-US/browser/aboutDialog.ftl b/browser/locales/en-US/browser/aboutDialog.ftl
-index 1b30273aa05fec52d98276ee70ad43be63f985b0..48e372632b02e9ffc0f4fcb72f2ca75c6bfb5783 100644
+index 1b30273aa05fec52d98276ee70ad43be63f985b0..7b95356fa21d5f30c7f76e82d8828ea91993ad25 100644
 --- a/browser/locales/en-US/browser/aboutDialog.ftl
 +++ b/browser/locales/en-US/browser/aboutDialog.ftl
-@@ -113,3 +113,17 @@
+@@ -113,3 +113,18 @@ aboutdialog-version-arch = { $version } ({ $arch })
  #   $isodate (String): date in ISO format, e.g. 2019-01-16
  #   $arch (String): name of the architecture (arm, aarch64, etc.)
  aboutdialog-version-arch-nightly = { $version } ({ $isodate }) ({ $arch })
 +
 +# Yume source-development-only About/support panel. No update status or
 +# submission is inferred from GitHub or the network.
++yume-dev-independence = Yume is an independent project based on Firefox and Gecko open-source code. It is not affiliated with or endorsed by Mozilla.
 +yume-dev-update-status = Source-development build. Checking and installing updates are unavailable in this build. This does not mean the version is up to date.
-+yume-dev-project-links = Private project links. A GitHub account with access is required. The website is not publicly hosted yet; there is no Windows installer.
++yume-dev-project-links = Project links on GitHub. The public website address is not verified yet; there is no Windows installer.
 +yume-dev-website-source = Website source
-+yume-dev-releases = Private releases
++yume-dev-releases = Source releases
 +yume-dev-feedback-note = Open a GitHub issue form, review your text, and submit it yourself. No logs or account information are included automatically.
 +yume-dev-report-bug = Report a bug
 +yume-dev-suggest-idea = Suggest an idea
-+yume-dev-star-note = Enjoy Yume? You can star the repository if you have access.
++yume-dev-star-note = Enjoy Yume? You can star the repository.
 +yume-dev-open-repository = Open GitHub repository
 +yume-dev-star-dismiss =
 +    .label = Dismiss

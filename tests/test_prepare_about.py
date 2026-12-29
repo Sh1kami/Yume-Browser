@@ -40,6 +40,7 @@ class AboutOverlayTests(unittest.TestCase):
         xml="\n".join(x[1:] for x in lines[start:end+1])
         panel=ET.fromstring(xml)
         self.assertEqual(panel.attrib["hidden"],"true")
+        self.assertIsNotNone(panel.find('description[@data-l10n-id="yume-dev-independence"]'))
         hrefs=[x.attrib["href"] for x in panel.iter() if "href" in x.attrib]
         self.assertEqual(len(hrefs),5)
         self.assertTrue(all(x.startswith("https://github.com/Sh1kami/Yume-Browser") for x in hrefs))
