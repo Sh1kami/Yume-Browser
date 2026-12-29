@@ -16,3 +16,12 @@ The two local static WebP illustrations, sunset.webp and rain.webp, were generat
 See also the [project asset notes](https://github.com/Sh1kami/Yume-Browser/blob/main/ASSETS.md).
 
 No native Windows browser, installer, updater, compatibility or performance guarantee is provided by this website.
+
+## Genuine local design-preview captures
+
+The added screenshot images were rendered from the actual local Yume source-preview at exact source commit `96af3b99ca1fd703a0dccabbc01278c0687d13db`, using sandboxed Chromium 158.0.8127.0 on a synthetic 1440px desktop viewport. The normal scene/palette controls selected the two variants; the browser captured the rendered preview window, not a recreated illustration or native Gecko runtime. No user data, account or external website requests were included. Both WebP files are lossless conversions of original 723 × 518 RGB PNG captures with verified decoded pixel equality. The original artwork provenance and code license above are unchanged.
+
+| Screenshot | Original PNG SHA-256 | Lossless WebP SHA-256 |
+|---|---|---|
+| assets/preview-sunset.webp | 639855b4901fd72afff7cb76c3df0c94610090141155c785b5161c0a97e093d7 | 2930f9cec5eaac9a9ec8e2b28368627e60620bd51d4b3e8b9758af33709575a2 |
+| assets/preview-rain.webp | 916629893dba19e94b8d1999aa4804f337d06b1df935a57cd83a242fa5a9017e | 7bac59f4b8294345c0450222596674eb7bb0f6ebd68951c3c8ef366804b5e45f |
