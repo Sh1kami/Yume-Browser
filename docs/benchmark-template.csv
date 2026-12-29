@@ -1,1 +1,0 @@
-build_commit,variant,hardware,os,profile_mode,tab_count,run,scenario,cold_start_ms,warm_start_ms,process_private_bytes,process_working_set_bytes,idle_cpu_percent,gpu_percent,frame_p95_ms,input_p95_ms,decoder_count,reclaim_bytes,resume_ms,notes

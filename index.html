@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru" data-theme="sakura" data-motion="soft" data-scene="sunset">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; font-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#19152b">
+<meta name="description" content="Yume — будущий браузер на базе Gecko для Windows. Оригинальные аниме-темы, забота о ресурсах и интерактивный дизайн-превью.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yume · Браузер в твоём стиле">
+<meta property="og:description" content="Исследуй дизайн будущего браузера на Gecko. Ранняя разработка; установщик пока недоступен.">
+<meta property="og:image" content="assets/sunset.webp">
+<title>Yume · Браузер в твоём стиле</title>
+<link rel="icon" href="assets/star.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="topbar">
+ <div class="wrap nav-inner"><a class="brand" href="#home"><img src="assets/star.svg" alt="" width="30" height="30">Yume<span class="brand-divider"></span><small>DESIGN PREVIEW</small></a>
+ <nav aria-label="Главная навигация"><a href="#features">Возможности</a><a href="#themes">Темы</a><a href="#faq">Вопросы</a><a class="nav-cta" href="#demo">Интерфейс</a></nav></div>
+</header>
+<main id="main">
+<section class="hero" id="home" aria-labelledby="hero-title">
+ <img class="hero-art" src="assets/sunset.webp" alt="" width="1672" height="941" fetchpriority="high" decoding="async">
+ <div class="hero-shade" aria-hidden="true"></div>
+ <div class="wrap hero-copy"><div class="eyebrow"><span class="status-dot"></span> В РАЗРАБОТКЕ <span class="eyebrow-divider"></span> GECKO 162.0.2</div>
+ <h1 id="hero-title">Браузер<br>в твоём <em>стиле.</em></h1>
+ <p class="hero-sub">Тихая красота. Свой ритм.<br>Будущий Windows-браузер на настоящем Gecko.</p>
+ <a class="primary" href="#demo">Посмотреть интерфейс <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/></svg></a>
+ <p class="hero-meta">Ранний исходный этап · Установочной сборки пока нет</p>
+ </div>
+</section>
+<section id="demo" class="showcase wrap" aria-labelledby="demo-title">
+ <div class="showcase-head">
+ <div><span class="section-kicker">01 · ИНТЕРФЕЙС</span><h2 id="demo-title">Твоя новая вкладка.</h2><p class="muted">Интерактивная схема. Не работающий браузер.</p></div>
+ <div class="showcase-actions"><div class="segmented" role="group" aria-label="Сцена"><button disabled type="button" data-scene-select="sunset" aria-pressed="true">Закат</button><button disabled type="button" data-scene-select="rain" aria-pressed="false">Дождь</button></div>
+ <button class="icon-btn" type="button" id="expand" aria-label="Увеличить изображение интерфейса" title="Увеличить превью" hidden><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+ </div>
+ <div class="frame" id="demo-frame" data-view="home" aria-label="Демонстрационная схема браузера Yume">
+ <div class="window-top" aria-hidden="true"><span class="mini-brand"><img src="assets/star.svg" alt="" width="17" height="17">Yume</span><span class="tab active"><span class="tab-text">Новая вкладка</span><span>×</span></span><span class="tab quiet">Проект<span>×</span></span><span class="tab quiet">Музыка<span>×</span></span><span class="plus-tab">+</span><span class="window-buttons">− <i></i> ×</span></div>
+ <div class="toolbar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" /></svg><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg><svg viewBox="0 0 24 24"><path d="M19 10a7 7 0 1 0-1 7m1-7v-5m0 5h-5"/></svg><div class="url-field"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg><span>Поиск или адрес сайта</span></div><svg viewBox="0 0 24 24"><path d="m12 4 2.6 5.5 6 .8-4.3 4.1 1 6-5.3-2.8-5.3 2.8 1-6-4.3-4.1 6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 5v10m-4-4 4 4 4-4M5 19h14"/></svg><svg viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h14"/></svg></div>
+ <div class="browser-body">
+ <section class="pane home-pane" data-pane="home" aria-label="Новая вкладка, дизайн">
+ <img class="scene-art" src="assets/sunset.webp" alt="" width="1672" height="941" decoding="async">
+ <div class="scene-shade" aria-hidden="true"></div><div class="home-content"><div class="wordmark"><img class="reactive-star" src="assets/star.svg" alt="" width="56" height="56"><strong>Yume</strong></div><div class="search-demo" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 4 4"/></svg>Найти в интернете</div>
+ <div class="shortcuts" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m12 3 3 6 6 1-4.5 4.3 1 6-5.5-2.9-5.5 2.9 1-6L3 10l6-1z"/></svg>Избранное</span><span><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="13" rx="2"/><path d="M8 6V4h8v2M4 11h16"/></svg>Проекты</span><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Почта</span><span><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Добавить</span></div></div>
+ <div class="screen-label"><span></span> <span class="scene-name">Сакура на закате</span></div>
+ </section>
+ <section class="pane settings-pane" data-pane="sleep" aria-label="Производительность, дизайн" hidden>
+ <div class="settings-nav" aria-hidden="true"><h4>Настройки</h4><span>Основные</span><span>Оформление</span><span class="selected">Производительность</span><span>Приватность</span></div>
+ <div class="settings-content"><div class="panel-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 9-12h-6z"/></svg><div><h3>Спящие вкладки</h3><p>Консервативный выбор, не замер памяти</p></div></div>
+ <div class="setting-banner"><strong>Balanced</strong><p>Кандидаты освобождаются только после проверки штатным механизмом Gecko. Сейчас показана схема решения.</p></div>
+ <div class="state-row"><span><i class="protected-dot"></i> Активная вкладка</span><b>Защищена</b></div><div class="state-row"><span><i class="protected-dot"></i> Медиаплеер / форма</span><b>Не выгружать</b></div><div class="state-row"><span><i class="sleep-dot"></i> Неактивная вкладка</span><b>Нужна проверка</b></div>
+ </div></section>
+ <section class="pane settings-pane" data-pane="extensions" aria-label="Расширения, дизайн" hidden>
+ <div class="settings-nav" aria-hidden="true"><h4>Дополнения</h4><span class="selected">Расширения</span><span>Темы</span><span>Разрешения</span><span>Обновления</span></div>
+ <div class="settings-content"><div class="panel-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4c2-1 4 0 4 2s-2 3-4 2v4h6v6h-6v-3c-2 1-4 0-4-2s2-3 4-2v-2H9V7c-2 1-4 0-4-2s2-3 4-2z"/></svg><div><h3>WebExtensions</h3><p>Сохраняем модель безопасности Firefox</p></div></div>
+ <div class="setting-banner"><strong>Поддержка проверяется на нативной сборке</strong><p>Целевой стандарт WebExtensions; конкретные дополнения пока не запускались в Yume.</p></div>
+ <div class="state-row"><span>Подписи дополнений</span><b>Обязательны</b></div><div class="state-row"><span>Приватные окна</span><b>Отдельное разрешение</b></div><div class="state-row"><span>Темы пользователя</span><b>Без подмены</b></div></div></section>
+ </div><span class="frame-notice">ДИЗАЙН-ПРЕВЬЮ · НЕ БРАУЗЕР</span></div>
+ <p class="caption"><span class="caption-dot"></span> Оригинальные иллюстрации · сцены статические · нативная интеграция впереди</p>
+ <noscript><p class="muted">Это статическая схема. Выбор сцен и экранов работает при включённом JavaScript.</p></noscript>
+ <div role="status" aria-live="polite" class="sr" id="announcement"></div>
+</section>
+<section class="wrap features" id="features" aria-labelledby="features-title">
+ <span class="section-kicker">02 · НАПРАВЛЕНИЕ</span><h2 id="features-title">Красота без суеты.</h2>
+ <div class="feature-grid">
+  <button class="feature-card" type="button" data-feature="home" aria-pressed="true" aria-controls="demo-frame" disabled><span class="card-art wallpaper-icon"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg></span><strong>Живые обои</strong><span>Постер сразу. Движение только в видимой новой вкладке; политика остановки уже проверена отдельно.</span><small>Открыть схему →</small></button>
+  <button class="feature-card" type="button" data-feature="sleep" aria-pressed="false" aria-controls="demo-frame" disabled><span class="card-art sleep-icon"><i></i><i></i><i></i><b>z<sup>z</sup></b></span><strong>Спящие вкладки</strong><span>Опора на штатный Gecko. Активное медиа, приватность, несохранённые формы и неизвестное состояние защищены.</span><small>Открыть схему →</small></button>
+  <button class="feature-card" type="button" data-feature="extensions" aria-pressed="false" aria-controls="demo-frame" disabled><span class="card-art addon-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 19h15c-3-3-3-7 0-10 3-3 8-3 11 0 3 3 3 7 0 10h14v15c-3-3-7-3-10 0-3 3-3 8 0 11 3 3 7 3 10 0v9H38c3-3 3-7 0-10-3-3-8-3-11 0-3 3-3 7 0 10H12V42c3 3 7 3 10 0 3-3 3-8 0-11-3-3-7-3-10 0z"/></svg></span><strong>Расширения</strong><span>Цель — привычные WebExtensions. Подписи и приватные разрешения остаются; конкретная совместимость впереди.</span><small>Открыть схему →</small></button>
+ </div>
+</section>
+<section class="wrap themes" id="themes" aria-labelledby="theme-title">
+ <div class="section-heading"><div><span class="section-kicker">03 · СВОЙ РИТМ</span><h2 id="theme-title">Настроение в одном клике.</h2><p class="muted">Две оригинальные сцены и семь палитр. Нейтральная — без изображения.</p></div>
+ <div class="segmented motion" role="group" aria-label="Движение"><button type="button" data-motion-select="off" aria-pressed="false" disabled>Выкл</button><button type="button" data-motion-select="soft" aria-pressed="true" disabled>Мягкое</button><button type="button" data-motion-select="jelly" aria-pressed="false" disabled>Желейное</button></div></div>
+ <div class="swatch-grid" role="group" aria-label="Палитры">
+ <button class="swatch" data-theme-select="sakura" type="button" aria-pressed="true" disabled><img class="sample" src="assets/sunset.webp" alt="" loading="lazy" decoding="async" width="1672" height="941"><strong>Сакура</strong><small>Закат</small></button>
+ <button class="swatch" data-theme-select="rain" type="button" aria-pressed="false" disabled><img class="sample" src="assets/rain.webp" alt="" loading="lazy" decoding="async" width="1672" height="941"><strong>Дождь</strong><small>Ночное окно</small></button>
+ <button class="swatch" data-theme-select="moon" type="button" aria-pressed="false" disabled><span class="sample moon"></span><strong>Луна</strong><small>Эскиз палитры</small></button>
+ <button class="swatch" data-theme-select="winter" type="button" aria-pressed="false" disabled><span class="sample winter"></span><strong>Зима</strong><small>Эскиз палитры</small></button>
+ <button class="swatch" data-theme-select="sea" type="button" aria-pressed="false" disabled><span class="sample sea"></span><strong>Море</strong><small>Эскиз палитры</small></button>
+ <button class="swatch" data-theme-select="cafe" type="button" aria-pressed="false" disabled><span class="sample cafe"></span><strong>Кофейня</strong><small>Эскиз палитры</small></button>
+ <button class="swatch" data-theme-select="neutral" type="button" aria-pressed="false" disabled><span class="sample neutral"></span><strong>Нейтральная</strong><small>Без сцены</small></button>
+ </div>
+ <a class="text-link" href="#demo">К превью интерфейса ↑</a>
+</section>
+<section id="faq" class="wrap faq" aria-labelledby="faq-title"><span class="section-kicker">04 · ВОПРОСЫ</span><h2 id="faq-title">Частые вопросы.</h2>
+ <details><summary>На чём основан Yume?</summary><p>На исходном Firefox 162.0.2 и движке Gecko, не на WebView или Electron. Есть два проверенных исходных патча; нативная сборка Windows ещё не выполнена.</p></details>
+ <details><summary>Где скачать браузер?</summary><p>Пока нигде. Эта страница показывает дизайн и направление настоящего браузера. Установщик, размер, контрольная сумма и кнопка скачивания появятся только после проверенного подписанного релиза.</p></details>
+ <details><summary>Когда останавливаются живые обои?</summary><p>Целевая политика разрешает декодер лишь активной видимой внутренней вкладке обычного окна. В фоне, приватном режиме, при неизвестном состоянии, reduced motion или батарее по умолчанию остаётся статичный постер. Модуль решения проверен; Gecko adapter и видеосцены ещё впереди.</p></details>
+ <details><summary>Как засыпают вкладки?</summary><p>Через штатный TabUnloader после проверки текущего состояния. Нельзя выгружать активные и защитные вкладки только по таймеру. Реальные показатели памяти ещё не измерялись.</p></details>
+ <details><summary>Будут ли работать расширения?</summary><p>Цель — стандарт WebExtensions и подписанные дополнения Firefox. Конкретные расширения и приватные разрешения ещё предстоит проверить на Windows.</p></details>
+ <details><summary>Можно ли перенести данные из другого браузера?</summary><p>Планируем отдельный добровольный импорт только после проверки профилей и согласия. Текущий исходный эксперимент не должен открывать или изменять существующий Firefox-профиль.</p></details>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><img src="assets/star.svg" alt="" width="26" height="26">Yume</a><span>Браузер в твоём стиле · Ранняя разработка</span><nav aria-label="Нижняя навигация"><a href="#demo">Интерфейс</a><a href="#faq">Вопросы</a></nav></div></footer>
+<dialog id="preview-dialog" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title">Увеличенное превью</h2><button class="icon-btn" type="button" id="close-dialog" aria-label="Закрыть превью" title="Закрыть"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div><div id="dialog-frame"></div><p class="muted">Схема интерфейса, не работающий браузер. Escape — закрыть.</p></dialog>
+</body>
+</html>
