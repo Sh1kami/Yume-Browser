@@ -11,13 +11,19 @@ import {
 const patch = await readFile(new URL("../native/patches/0004-yume-source-dev-about-support.patch", import.meta.url), "utf8");
 const preview = await readFile(new URL("../preview/index.html", import.meta.url), "utf8");
 
-test("fixed links open the project's site source, release list and explicit issue forms only", () => {
+test("fixed links open the verified Yume site, release list and explicit issue forms only", () => {
   assert.ok(Object.isFrozen(projectLinks));
   for (const [key,href] of Object.entries(projectLinks)) {
     const url=new URL(href);
     assert.equal(url.protocol,"https:");
-    assert.equal(url.hostname,"github.com");
-    assert.match(url.pathname,/^\/Sh1kami\/Yume-Browser(?:\/|$)/);
+    if(key==="website") {
+      assert.equal(href,"https://sh1kami.github.io/Yume-Browser/");
+      assert.equal(url.hostname,"sh1kami.github.io");
+      assert.equal(url.pathname,"/Yume-Browser/");
+    } else {
+      assert.equal(url.hostname,"github.com");
+      assert.match(url.pathname,/^\/Sh1kami\/Yume-Browser(?:\/|$)/);
+    }
     assert.equal(url.hash,"");
     assert.equal(url.username,"");
     assert.equal(url.password,"");
@@ -31,7 +37,7 @@ test("fixed links open the project's site source, release list and explicit issu
       assert.equal(url.searchParams.get("title"),key==="bugForm"?"Bug: ":"Idea: ");
     } else assert.equal(url.search,"");
   }
-  for (const invalid of ["__proto__","constructor","download","update","https://example.invalid",null,{}]) {
+  for (const invalid of ["__proto__","constructor","websiteSource","download","update","https://example.invalid",null,{}]) {
     assert.equal(getProjectLink(invalid),null);
   }
   assert.match(preview,/target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"/);

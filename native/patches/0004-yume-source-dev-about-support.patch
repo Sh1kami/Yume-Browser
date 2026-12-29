@@ -68,7 +68,7 @@ index 9ce7aa058ce2156bcb213984416282da05d7e69b..6995954cfd0b8472732cdc6adb6d0cc7
  
  init();
 diff --git a/browser/base/content/aboutDialog.xhtml b/browser/base/content/aboutDialog.xhtml
-index 6effd7760903c22d92248db48c02c843b2497b4f..a9c66e3bfc0d867d6e3e69524a2df019b0d29dbe 100644
+index 6effd7760903c22d92248db48c02c843b2497b4f..83284a32638c76317974593a09e5dc1157cc3108 100644
 --- a/browser/base/content/aboutDialog.xhtml
 +++ b/browser/base/content/aboutDialog.xhtml
 @@ -116,6 +116,43 @@
@@ -86,8 +86,8 @@ index 6effd7760903c22d92248db48c02c843b2497b4f..a9c66e3bfc0d867d6e3e69524a2df019
 +            <description class="text-blurb" data-l10n-id="yume-dev-project-links"/>
 +            <description class="text-blurb">
 +              <label id="yume-dev-site-link" is="text-link"
-+                     href="https://github.com/Sh1kami/Yume-Browser/tree/gh-pages"
-+                     data-l10n-id="yume-dev-website-source"/>
++                     href="https://sh1kami.github.io/Yume-Browser/"
++                     data-l10n-id="yume-dev-website"/>
 +              <label id="yume-dev-release-link" is="text-link"
 +                     href="https://github.com/Sh1kami/Yume-Browser/releases"
 +                     data-l10n-id="yume-dev-releases"/>
@@ -116,7 +116,7 @@ index 6effd7760903c22d92248db48c02c843b2497b4f..a9c66e3bfc0d867d6e3e69524a2df019
            <vbox id="experimental" hidden="true">
              <description class="text-blurb" id="warningDesc" data-l10n-id="warningDesc-version"></description>
 diff --git a/browser/locales/en-US/browser/aboutDialog.ftl b/browser/locales/en-US/browser/aboutDialog.ftl
-index 1b30273aa05fec52d98276ee70ad43be63f985b0..7b95356fa21d5f30c7f76e82d8828ea91993ad25 100644
+index 1b30273aa05fec52d98276ee70ad43be63f985b0..7a938fb06915c33e36480ad2354a279c42ac2148 100644
 --- a/browser/locales/en-US/browser/aboutDialog.ftl
 +++ b/browser/locales/en-US/browser/aboutDialog.ftl
 @@ -113,3 +113,18 @@ aboutdialog-version-arch = { $version } ({ $arch })
@@ -128,8 +128,8 @@ index 1b30273aa05fec52d98276ee70ad43be63f985b0..7b95356fa21d5f30c7f76e82d8828ea9
 +# submission is inferred from GitHub or the network.
 +yume-dev-independence = Yume is an independent project based on Firefox and Gecko open-source code. It is not affiliated with or endorsed by Mozilla.
 +yume-dev-update-status = Source-development build. Checking and installing updates are unavailable in this build. This does not mean the version is up to date.
-+yume-dev-project-links = Project links on GitHub. The public website address is not verified yet; there is no Windows installer.
-+yume-dev-website-source = Website source
++yume-dev-project-links = Yume website and source releases. There is no Windows installer.
++yume-dev-website = Yume website
 +yume-dev-releases = Source releases
 +yume-dev-feedback-note = Open a GitHub issue form, review your text, and submit it yourself. No logs or account information are included automatically.
 +yume-dev-report-bug = Report a bug

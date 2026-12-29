@@ -5,7 +5,7 @@
 const REPO = "https://github.com/Sh1kami/Yume-Browser";
 export const projectLinks = Object.freeze({
   repository: REPO,
-  websiteSource: REPO + "/tree/gh-pages",
+  website: "https://sh1kami.github.io/Yume-Browser/",
   releases: REPO + "/releases",
   bugForm: REPO + "/issues/new?title=Bug%3A%20",
   ideaForm: REPO + "/issues/new?title=Idea%3A%20",

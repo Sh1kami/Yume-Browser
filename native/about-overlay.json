@@ -4,13 +4,13 @@
   "upstreamTree": "3dbfa9cc645e6f7b76c5c32677b0ea838a96f5c0",
   "stage3PlanSha256": "36e9b9646fbdc98f900b2e0e88b545c7c5e6313ad5972bb3713259dbb0bf30b5",
   "patch": "native/patches/0004-yume-source-dev-about-support.patch",
-  "patchSha256": "b9d93163b31d31019ebbe6ea4304fbfc53b45d56b07d6a2fd8fdbf5557439989",
+  "patchSha256": "c128d906fba6976084146bb91994fdd20d233cb041944ed31cb581ce30da317d",
   "files": [
     {
       "path": "browser/base/content/aboutDialog.xhtml",
       "baseBlobSha1": "6effd7760903c22d92248db48c02c843b2497b4f",
-      "patchedBlobSha1": "a9c66e3bfc0d867d6e3e69524a2df019b0d29dbe",
-      "patchedSha256": "3ac138f512eb5c1cf921d01fad1f43c1885dfb2bbd543889b9ca56ad9560b3ca"
+      "patchedBlobSha1": "83284a32638c76317974593a09e5dc1157cc3108",
+      "patchedSha256": "9b51bcce5d4ccca7278665ae45016c30622b42998e7b585fe8fc9b61eed94a8b"
     },
     {
       "path": "browser/base/content/aboutDialog.js",
@@ -21,8 +21,8 @@
     {
       "path": "browser/locales/en-US/browser/aboutDialog.ftl",
       "baseBlobSha1": "1b30273aa05fec52d98276ee70ad43be63f985b0",
-      "patchedBlobSha1": "7b95356fa21d5f30c7f76e82d8828ea91993ad25",
-      "patchedSha256": "6cdf470c534d2d4ab03419ff4772cb178c787b8329688d377aa4d2d1e0aa39ca"
+      "patchedBlobSha1": "7a938fb06915c33e36480ad2354a279c42ac2148",
+      "patchedSha256": "6b0af98813e8c504231eebf90445939d3c8e67317c029b87e12bcdf030b8799e"
     }
   ]
 }

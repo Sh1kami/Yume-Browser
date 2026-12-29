@@ -25,5 +25,20 @@
   "actualUpdateCheck": false,
   "releaseReady": false,
   "prepublicationCopyRevalidated": true,
-  "aboutPatchSha256": "b9d93163b31d31019ebbe6ea4304fbfc53b45d56b07d6a2fd8fdbf5557439989"
+  "aboutPatchSha256": "c128d906fba6976084146bb91994fdd20d233cb041944ed31cb581ce30da317d",
+  "publicPagesDirectLinkSyntheticRevalidated": true,
+  "priorDesignPreviewCapture": {
+    "sourceCommit": "96af3b99ca1fd703a0dccabbc01278c0687d13db",
+    "browser": "Chromium 158.0.8127.0",
+    "nativeGecko": false,
+    "desktopWidths": [
+      1440
+    ],
+    "mobileWidths": [
+      430
+    ],
+    "realScenePaletteOffDismissControls": true,
+    "externalRequests": 0,
+    "errors": 0
+  }
 }

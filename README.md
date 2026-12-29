@@ -50,9 +50,9 @@ node --test tests/core.test.mjs
 
 ## Сайт проекта / Project site
 
-[Исходники отдельного лендинга в gh-pages](https://github.com/Sh1kami/Yume-Browser/tree/gh-pages). Статический сайт готов и проверен на пяти разрешениях. Здесь ссылка на исходную ветку сайта; работающий публичный адрес GitHub Pages пока не подтверждён.
+**[Сайт Yume](https://sh1kami.github.io/Yume-Browser/)** · [Исходники сайта в gh-pages](https://github.com/Sh1kami/Yume-Browser/tree/gh-pages). GitHub Pages опубликован и проверен. Сайт описывает проект и дизайн-превью, не готовый нативный браузер.
 
-[Source-only dev-preview v0.1.0-dev-preview.1](https://github.com/Sh1kami/Yume-Browser/releases/tag/v0.1.0-dev-preview.1).
+[Source-only dev-preview v0.1.0-dev-preview.1](https://github.com/Sh1kami/Yume-Browser/releases/tag/v0.1.0-dev-preview.1) · [ZIP исходников (не установщик)](https://github.com/Sh1kami/Yume-Browser/archive/refs/tags/v0.1.0-dev-preview.1.zip).
 
 
 ## Stage 3 · оригинальные локальные обои
@@ -72,7 +72,7 @@ python tools/prepare_wallpapers.py apply --checkout /absolute/path/to/yume-upstr
 
 ## Stage 4 · «О Yume», поддержка и обновления
 
-В локальном превью есть раздел «О Yume»: состояние разработки, ссылки на исходники сайта и выпуски, две явные кнопки для формы GitHub Issues (ошибка/идея), мягкое напоминание о звёздочке только внутри About и локальное закрытие. Только сам пользователь в своём аккаунте GitHub открывает форму, проверяет текст и нажимает Submit; содержимое компьютера, логины и логи не прикладываются. Ссылки не открываются автоматически. Адрес Pages ещё не подтверждён; Windows-установщика нет.
+В локальном превью есть раздел «О Yume»: состояние разработки, ссылки на сайт Yume и исходные выпуски, две явные кнопки для формы GitHub Issues (ошибка/идея), мягкое напоминание о звёздочке только внутри About и локальное закрытие. Только сам пользователь в своём аккаунте GitHub открывает форму, проверяет текст и нажимает Submit; содержимое компьютера, логины и логи не прикладываются. Ссылки не открываются автоматически. Сайт Yume опубликован на GitHub Pages; Windows-установщика нет.
 
 Четвёртый нативный source patch добавляет аналогичный компактный раздел в настоящий upstream About dialog, **только** для exact Yume source-dev identity без updater. Штатные Mozilla updater, security/signing, license/credits, telemetry и пользовательские данные не меняются. Статус обновлений: «Проверка недоступна в source-dev», не «последняя версия». Открытие списка исходных выпусков — не проверка подписи и не установка. Реальный подписанный собственный native updater нужен перед дистрибуцией.
 
@@ -83,6 +83,6 @@ python tools/prepare_about.py check --checkout /absolute/path/to/yume-upstream-d
 python tools/prepare_about.py apply --checkout /absolute/path/to/yume-upstream-dev --confirm-source-dev-only
 ```
 
-Stage 2 и 3 source overlay/asset contracts неизменны. 22/22 Python, 15/15 Node; 11 точных официальных исходных blobs в маленьком независимом synthetic Git checkout, 14 итоговых files/hash/index PASS. Реальный native About, configure/build/installer/update check, внешние GitHub действия и новая визуальная проверка Chromium не выполнялись. [Stage 4: подробный контракт и все ограничения](docs/STAGE4-ABOUT-SUPPORT.md).
+Stage 2 и 3 source overlay/asset contracts неизменны. 22/22 Python, 15/15 Node; 11 точных официальных исходных blobs в маленьком независимом synthetic Git checkout, 14 итоговых files/hash/index PASS. Реальный native About, configure/build/installer/update check и внешние GitHub действия не выполнялись. Локальное дизайн-превью предшествующего точного checkpoint 96af3b9 было визуально проверено в Chromium 158 с браузерным sandbox: 1440px desktop, два варианта сцены, About и 430px mobile, без внешних запросов или ошибок. Это не Gecko runtime. [Stage 4: подробный контракт и все ограничения](docs/STAGE4-ABOUT-SUPPORT.md).
 
 Исходный код Yume и сайта лицензируется по [MPL-2.0](LICENSE). Оригинальные статичные иллюстрации указаны отдельно в [ASSETS.md](ASSETS.md); лицензия на код сама по себе не является новой лицензией на эти изображения.
