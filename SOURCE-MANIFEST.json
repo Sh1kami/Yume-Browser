@@ -225,9 +225,9 @@
     },
     {
       "path": "preview/style.css",
-      "bytes": 13958,
-      "sha256": "eb81a098bd62e3c9a93ec34184b55e23f59abd87e4f6921e810130a1c4a0fc27",
-      "gitBlobSha1": "9f53d1b482a704b829236ee6e662788899f35089"
+      "bytes": 14643,
+      "sha256": "e3376f4ece30c5ed9889703bb33b10e109854fa17dea0bece7e669fa9e87a5bb",
+      "gitBlobSha1": "5c558046984a99894cc8dab0d4db43284066b0be"
     },
     {
       "path": "preview/support.mjs",
