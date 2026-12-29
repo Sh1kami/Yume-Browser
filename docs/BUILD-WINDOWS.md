@@ -92,3 +92,16 @@ python /absolute/path/to/Yume-Browser/tools/prepare_wallpapers.py verify-dist --
 ```
 
 Expected local files under `dist/bin/yume/wallpapers/`: `yume-sunset.webp`, `yume-rain.webp`. This verifies bytes only, not an installer, actual display or Firefox runtime. Later, in the isolated **normal** throwaway profile, use the stock newtab customization "Wallpapers / Upload image" picker (if exposed) to choose one of those exact files. Nothing imports automatically. Native feature availability may depend on upstream state/configuration; if the picker is not present, stop for native review, do not force hidden flags, bypass permissions, adjust RemoteSettings or alter telemetry. This isolated experiment is not a usable or distributeable browser.
+
+## Optional Stage 4: add the source-dev About panel
+
+Same fresh exact pinned Windows source checkout and security/build gates. Rather than Stage2 or Stage3 apply, use the cumulative Stage4 alternative:
+
+```sh
+python /absolute/path/to/Yume-Browser/tools/prepare_about.py check --checkout /absolute/path/to/yume-upstream-dev
+python /absolute/path/to/Yume-Browser/tools/prepare_about.py apply --checkout /absolute/path/to/yume-upstream-dev --confirm-source-dev-only
+```
+
+Four exact text patches and two binary additions are staged together. Do not apply to any already patched/dirty checkout. Next exact Stage2 mozconfig + separate configure evidence + native build, then optional Stage4 `verify-dist --dist-bin ...` (only checks local wallpaper bytes).
+
+Only the future disposable offline VM can verify the real Help → About Yume dialog, compact layout at varied Windows DPI/small viewport, Fluent fallback, keyboard focus and link behavior. About shows "updates unavailable in source-dev", never claims "up-to-date". Buttons open fixed private GitHub web pages only by direct user choice; do not test with real accounts or submit actual feedback, stars, downloads or update checks from the offline VM. Local preference dismissal must work without credentials; official Firefox release notes are hidden only in exact dev dialog, upstream license/credits and actual native updater path retained. No installer/distribution, product release or automatic update enabled.

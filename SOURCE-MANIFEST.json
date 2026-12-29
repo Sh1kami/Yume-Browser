@@ -21,9 +21,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 9197,
-      "sha256": "5d336a1133f7d1b4cf2c38d13cf2a86100555c007e47f0d4ceb3f77e050a415e",
-      "gitBlobSha1": "4e836a31934c7b32fa8e6dc03b20f8b4d9c1e565"
+      "bytes": 11796,
+      "sha256": "99945d8822f0d43a5d5ebb7a7666123a52c5a0f038116b3893f2800b806019af",
+      "gitBlobSha1": "3a44390ced3ce8c0273afc3a77c0b26462357bf6"
     },
     {
       "path": "core/lifecycle.mjs",
@@ -36,6 +36,12 @@
       "bytes": 1788,
       "sha256": "8af7034d427eafee10586af60e5ca7dea2940a43778acac25f0786bc8f498228",
       "gitBlobSha1": "fe2df6027964c68e3d92614d5fc87a2d77423119"
+    },
+    {
+      "path": "core/support-policy.mjs",
+      "bytes": 1624,
+      "sha256": "d0557acfe8e4737eb18670d3015e0494a0e4e9917af1b7018b81eaccb7755379",
+      "gitBlobSha1": "58e4290363589824d6400f058ffeddab50feeb82"
     },
     {
       "path": "core/theme-manifest.mjs",
@@ -69,21 +75,21 @@
     },
     {
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 12058,
-      "sha256": "fc39a7dde2b7ff310c34f804f478504e8c826593d6af767943db05a15b6b5560",
-      "gitBlobSha1": "2a2ff9fa62b113cacf642c147bd9c97e079cc5b7"
+      "bytes": 13029,
+      "sha256": "5d69e314c8419416b91764fb0a5ef142fc6243baf53b606759582bb59fe5afc5",
+      "gitBlobSha1": "05afb4a24767794eaa2765a438134771e575ca43"
     },
     {
       "path": "docs/BUILD-WINDOWS.md",
-      "bytes": 11659,
-      "sha256": "817c636e0cfe26df6e8d15195388ead261aac7de31db05b9fa3436111e8277a3",
-      "gitBlobSha1": "427ed3e24d20c7670f4b3039658a9958eecf81e9"
+      "bytes": 13127,
+      "sha256": "a4b6d4b262b2b5c9e7b118adc19d24fa4913fc5b718022839c4932c35dc210d0",
+      "gitBlobSha1": "a49fbec8e199c01aee744a5dd3a8cf0bb53b2a5b"
     },
     {
       "path": "docs/QA.md",
-      "bytes": 3913,
-      "sha256": "bb06e80b17b67555427a71a03f0c546488b072dd208e5c39de516ab9660a7463",
-      "gitBlobSha1": "92a1971ef5624c008b23ab31a54d2b54654e3317"
+      "bytes": 4664,
+      "sha256": "1695ad7a9e11da78c89fa3ab6d0ccff65e526631e62e8e94db985252f567f671",
+      "gitBlobSha1": "4b40e70d5749807891d90b2b82dbf4fab684dc85"
     },
     {
       "path": "docs/STAGE2-IDENTITY.md",
@@ -96,6 +102,12 @@
       "bytes": 6407,
       "sha256": "aa20eded7d00331bee496c8a2508430e66f4e78e1af444f7f410943b54177123",
       "gitBlobSha1": "3d90e22ae8b71d2e8a9fb6ba2a09788768870c0b"
+    },
+    {
+      "path": "docs/STAGE4-ABOUT-SUPPORT.md",
+      "bytes": 8141,
+      "sha256": "1dc39e875539912620931e1281bc5b25d91fb91802983807ff47b12bf84894c3",
+      "gitBlobSha1": "0a7f069ff99381891a35c28b433b9530b7fe1811"
     },
     {
       "path": "docs/benchmark-template.csv",
@@ -120,6 +132,18 @@
       "bytes": 702,
       "sha256": "a86056bffda12576502d09fedd6c93566c8784d47e1addfb29e4ee2ef9ce93c2",
       "gitBlobSha1": "fc050cebf2424dc3054e430c8452f687af710b04"
+    },
+    {
+      "path": "docs/stage4-fragment-qa.json",
+      "bytes": 795,
+      "sha256": "4165488ad47c31278f869be79226a03acc85d8856f587769d0e12ab053d88bd8",
+      "gitBlobSha1": "c0059391c67b6d52316764239c7b8ff33bf93fc7"
+    },
+    {
+      "path": "native/about-overlay.json",
+      "bytes": 1292,
+      "sha256": "da0e4e2d302a52c0c1ac70d0d5a4123628e7924926a40e4dc305049ec8e0597b",
+      "gitBlobSha1": "ad3a0850611afd3dc285ccccecd4c5b4c4761dba"
     },
     {
       "path": "native/config/dev-win64.mozconfig",
@@ -164,6 +188,12 @@
       "gitBlobSha1": "cec96ac4b13da2659c10705cb30bab9057261213"
     },
     {
+      "path": "native/patches/0004-yume-source-dev-about-support.patch",
+      "bytes": 6487,
+      "sha256": "1aba8e23720bd12f8199e8b012f847d5c0f04846cb1a7bcb079bfbaf86db0030",
+      "gitBlobSha1": "d49557644cf5edb3d7f81938190e0cf6bf3abb6e"
+    },
+    {
       "path": "native/wallpaper-overlay.json",
       "bytes": 1308,
       "sha256": "36e9b9646fbdc98f900b2e0e88b545c7c5e6313ad5972bb3713259dbb0bf30b5",
@@ -171,9 +201,9 @@
     },
     {
       "path": "preview/index.html",
-      "bytes": 8116,
-      "sha256": "88027e5956d219b49c3368c8803f681debce842bc868f1ee388c38bfe7cbe859",
-      "gitBlobSha1": "4d7ce72e82b876d4e35f8f4efc162b6fc430afb9"
+      "bytes": 11276,
+      "sha256": "f5d387b35c59f4a6f2d987a2afa543f4e8d6661e34cf0364e1225ab194180883",
+      "gitBlobSha1": "1e875fa42af8a5d4d78704c7b1af16d0b087d284"
     },
     {
       "path": "preview/preview.mjs",
@@ -195,9 +225,15 @@
     },
     {
       "path": "preview/style.css",
-      "bytes": 12027,
-      "sha256": "b7bf9a3d3ac915a446bdfcf3589a34460df4539422756e942394437ca85b9e40",
-      "gitBlobSha1": "8d0b0f6d6ee0e5144304830c900d561ba3ab2ae5"
+      "bytes": 13958,
+      "sha256": "eb81a098bd62e3c9a93ec34184b55e23f59abd87e4f6921e810130a1c4a0fc27",
+      "gitBlobSha1": "9f53d1b482a704b829236ee6e662788899f35089"
+    },
+    {
+      "path": "preview/support.mjs",
+      "bytes": 1202,
+      "sha256": "05f885500703e77bc23a526ba8cbbf9451391d5366eaa365fdc491c908d4f506",
+      "gitBlobSha1": "e2d88cb4daaaa57cd88a28809f23b8f39ae4604e"
     },
     {
       "path": "tests/core.test.mjs",
@@ -218,6 +254,18 @@
       "gitBlobSha1": "873e29fe325d55ce20e885bf030ea14856167891"
     },
     {
+      "path": "tests/support-policy.test.mjs",
+      "bytes": 7974,
+      "sha256": "171a27de43b35fc50c4810ba5d9cc578b7d8897a04ddae91bb777da71331d698",
+      "gitBlobSha1": "1142d36aae9d5ccc92cb0a852b74e2e93c058a49"
+    },
+    {
+      "path": "tests/test_prepare_about.py",
+      "bytes": 2731,
+      "sha256": "a5dfaeece696d6adac4be0154408c66d03c4aae6d134e6c723c4146a84ff24f6",
+      "gitBlobSha1": "d5843a4fde8a782b6bcd23f8a76616ebaddb4ed0"
+    },
+    {
       "path": "tests/test_prepare_overlay.py",
       "bytes": 10936,
       "sha256": "eacd68bb3a1f82532667cb3a5a19e7482ca73fc36eedeaf284b0954cc98ea4a1",
@@ -231,9 +279,15 @@
     },
     {
       "path": "tests/test_preview_assets.py",
-      "bytes": 3217,
-      "sha256": "e69a0613aca67526e8467ca5f37f92aa4ffa9ae6478b2d5407ede6ae86cf163a",
-      "gitBlobSha1": "751d77820a9258956316e919050817073b38bb28"
+      "bytes": 3686,
+      "sha256": "fe09171257f5512f52c2a08130bae8da868c3225ff93260ae5ba1abb37083e8c",
+      "gitBlobSha1": "8b46506ed0a368fa45c76d50e5923a17ede59836"
+    },
+    {
+      "path": "tools/prepare_about.py",
+      "bytes": 4309,
+      "sha256": "b75f16ef9762eb5d7b785cd993f04dd689c09402565399feb10e9a2653d541ee",
+      "gitBlobSha1": "29da2eabf807b86b132bdc5c0ea789918a96ed78"
     },
     {
       "path": "tools/prepare_overlay.py",
@@ -254,5 +308,5 @@
       "gitBlobSha1": "3f2c8d5a55138d496d24072921091bd95fb40f23"
     }
   ],
-  "note": "All tracked source payloads excluding this manifest itself. Only two previously approved original WebP local art assets; no user reference image, full upstream checkout, installer, credentials or machine profile."
+  "note": "All tracked source payloads excluding this manifest itself. Two previously approved original WebP local art assets; no private kit reference, upstream checkout, binaries, credentials, accounts or machine profile."
 }

@@ -65,3 +65,18 @@ python tools/prepare_wallpapers.py apply --checkout /absolute/path/to/yume-upstr
 ```
 
 Три text patches + две бинарные добавки проверяются и применяются вместе. 18/18 Python, 10/10 Node (реальный локальный HTTP entrypoint и DOM-double controller); все 11 результирующих файлов проверены на independent exact-source-fragment fixture из восьми официальных blobs. Production CLI отклоняет синтетический tree. Ни новый Chromium/Gecko render, ни mach configure/build, ни настоящий native picker не выполнены на этой стадии. [Stage 3: точный контракт, ограничения и QA](docs/STAGE3-WALLPAPERS.md).
+
+## Stage 4 · «О Yume», поддержка и обновления
+
+В локальном превью есть раздел «О Yume»: состояние разработки, ссылки на закрытые исходники сайта и выпуски, две явные кнопки для формы GitHub Issues (ошибка/идея), мягкое напоминание о звёздочке только внутри About и локальное закрытие. Только сам пользователь в разрешённом аккаунте GitHub открывает форму, проверяет текст и нажимает Submit; содержимое компьютера, логины и логи не прикладываются. Ссылки не открываются автоматически. Нет публичного Pages или Windows-установщика.
+
+Четвёртый нативный source patch добавляет аналогичный компактный раздел в настоящий upstream About dialog, **только** для exact Yume source-dev identity без updater. Штатные Mozilla updater, security/signing, license/credits, telemetry и пользовательские данные не меняются. Статус обновлений: «Проверка недоступна в source-dev», не «последняя версия». Открытие private releases — не проверка подписи и не установка. Реальный подписанный собственный native updater нужен перед дистрибуцией.
+
+Для всех четырёх патчей используется новый альтернативный helper на чистом pinned checkout:
+
+```sh
+python tools/prepare_about.py check --checkout /absolute/path/to/yume-upstream-dev
+python tools/prepare_about.py apply --checkout /absolute/path/to/yume-upstream-dev --confirm-source-dev-only
+```
+
+Stage 2 и 3 source overlay/asset contracts неизменны. 22/22 Python, 15/15 Node; 11 точных официальных исходных blobs в маленьком независимом synthetic Git checkout, 14 итоговых files/hash/index PASS. Реальный native About, configure/build/installer/update check, внешние GitHub действия и новая визуальная проверка Chromium не выполнялись. [Stage 4: подробный контракт и все ограничения](docs/STAGE4-ABOUT-SUPPORT.md).

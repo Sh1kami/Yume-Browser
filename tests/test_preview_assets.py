@@ -59,6 +59,12 @@ class PreviewStaticTests(unittest.TestCase):
             self.assertNotIn("https://",module)
             self.assertNotIn("scene.svg",get("/preview/style.css")[0].decode())
             get("/core/preview-preferences.mjs");get("/design/palettes.mjs")
+            support=get("/preview/support.mjs")[0].decode()
+            get("/core/support-policy.mjs")
+            self.assertNotIn("fetch(",support)
+            self.assertIn('data-update-state="unavailable-source-dev"',raw.decode())
+            self.assertIn('href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Bug%3A%20"',raw.decode())
+            self.assertIn('href="https://github.com/Sh1kami/Yume-Browser/issues/new?title=Idea%3A%20"',raw.decode())
         finally:
             server.shutdown();server.server_close();thread.join(timeout=5)
 

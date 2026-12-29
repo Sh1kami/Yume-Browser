@@ -15,3 +15,7 @@
 ## Stage 3 addition
 
 Two immutable local artwork files (same verified original Website WebPs) + dedicated finite local controls and guarded native resource packaging. Three source patches + 2 binary additions preflight/applied as one to eight exact official base source blobs in a small independent synthetic Git tree, 11 output blobs and SHA256/index paths PASS; full upstream remains absent and production CLI rejects the synthetic tree. 18 Python and 10 Node tests PASS; actual local HTTP preview entrypoint, CSP, both asset bytes/MIME and real controller exercised with DOM doubles, not a browser. No new Chromium render run due shared low-disk/QA priority. No source/native build/runtime/real picker or security/extension performance proof. [Stage 3](STAGE3-WALLPAPERS.md).
+
+## Stage 4 addition
+
+22 Python + 15 Node tests PASS. New About/support local HTTP/DOM-double controller and native authored About guard mock tests, immutable update-unavailable policy, finite explicit GitHub form URLs and local-only trusted star dismissal. Added XUL block XML parses, JS syntax and source apply/reverse PASS. Full four source patch series + two locked binary assets preflight/applied together to 11 official source blobs in independent synthetic fixture, 14 output hashes/index paths PASS, production CLI rejects fixture. Stage2/3 plans/tools preserved, native updater/security untouched. No actual native About runtime, web external action, signed update check, user PC, Pages or release change. [Stage 4](STAGE4-ABOUT-SUPPORT.md).

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "scope": "11 independently verified official upstream base blobs plus version marker in synthetic Git fixture, NOT full Firefox tree",
+  "textPatches": 4,
+  "binaryAssets": 2,
+  "outputFiles": 14,
+  "officialBaseFiles": 11,
+  "stage2And3Unchanged": true,
+  "preflight": "preflight-ok",
+  "apply": "applied-and-verified",
+  "allOutputHashesAndIndexPathsVerified": true,
+  "productionCLIRejectsSyntheticTree": true,
+  "nativeAboutAuthoredGuardSynthetic": true,
+  "previewControllerDomDouble": true,
+  "localHttpEntry": true,
+  "unitTests": {
+    "python": 22,
+    "node": 15
+  },
+  "nativeConfigure": false,
+  "nativeBuild": false,
+  "nativeRuntime": false,
+  "liveIssueCreation": false,
+  "liveStarAction": false,
+  "actualUpdateCheck": false,
+  "releaseReady": false
+}
